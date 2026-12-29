@@ -1,10 +1,13 @@
-# Spiele-Seiten
+# Alte Spiele, neu gebaut
 
-Schaufenster für die Spielprojekte, je Spiel ein Ordner. Reines HTML, CSS und JavaScript für GitHub Pages.
+Fünf alte Spiele, die jetzt direkt auf dem PC laufen, jedes mit eigener Seite und Vorher-Nachher-Vergleich.
 
-- `gemeinsam/`: Vergleichsregler mit Lupe (`vergleich.js`, `vergleich.css`) und anime.js
-- `hoehlenwelt-saga/`: erste fertige Seite
+**Ansehen: https://taktloss.github.io/SpieleSeiten/**
 
-Ansehen: `python3 -m http.server 4870 --bind 127.0.0.1`, dann http://localhost:4870/hoehlenwelt-saga/
+- `index.html`, `start/`: Startseite
+- `hoehlenwelt-saga/`, `bazooka-sue/`, `micro-maniacs/`, `zack-und-wiki/`, `madworld/`: je Spiel eine Seite
+- `gemeinsam/`: Vergleichsregler (`vergleich.js`, `vergleich.css`) und anime.js
 
-Die Bilder sind eigene Aufnahmen aus dem laufenden Spiel. Spieldaten gehören nicht in diesen Ordner.
+Reines HTML, CSS und JavaScript, ohne Bauschritt. Auf dem eigenen Rechner ansehen: `python3 -m http.server 4870 --bind 127.0.0.1`, dann http://localhost:4870/
+
+Die Bilder sind eigene Aufnahmen aus den laufenden Spielen. Spieldaten sind nicht enthalten und gehören nicht in diesen Ordner. Fanprojekte ohne Verbindung zu den Rechteinhabern.

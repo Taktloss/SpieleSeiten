@@ -1,0 +1,38 @@
+@font-face{font-family:"Red Hat Display";src:url(redhatdisplay.woff2) format("woff2");font-weight:300 900;font-display:swap}
+@font-face{font-family:"Red Hat Text";src:url(../hoehlenwelt-saga/schrift/redhattext-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Bookman;src:url(../hoehlenwelt-saga/schrift/bookman-demi.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"RocknRoll One";src:url(../bazooka-sue/schrift/rocknroll-one.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Fredoka;src:url(../micro-maniacs/schrift/fredoka.woff2) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:"Pirata One";src:url(../zack-und-wiki/schrift/pirata-one.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Kanit;src:url(../madworld/schrift/kanit-black-italic.woff2) format("woff2");font-weight:900;font-style:italic;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;display:flex;flex-direction:column;background:#15181f;color:#e6eaf2;font:400 1.08rem/1.5 "Red Hat Text",sans-serif}
+h1,p{margin:0}
+header{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px 48px;padding:30px clamp(16px,3vw,44px) 24px}
+h1{font:800 clamp(2.2rem,4.4vw,3.9rem)/1 "Red Hat Display",sans-serif;letter-spacing:-.03em}
+header p{max-width:34em;color:#b4bdcc}
+.reihe{flex:1;display:flex;min-height:520px;gap:4px}
+.spiel{--x:.5;position:relative;flex:1 1 0;min-width:0;overflow:hidden;color:#fff;text-decoration:none;transition:flex-grow .5s cubic-bezier(.2,.8,.2,1);background:#000}
+.spiel:is(:hover,:focus-visible){flex-grow:2.3}
+.bild{position:absolute;inset:0}
+/* Die Bilder behalten beim Aufklappen ihre Größe, nur der Ausschnitt wird breiter */
+.bild img{position:absolute;top:0;left:50%;width:max(100%,40vw);height:100%;translate:-50% 0;object-fit:cover;object-position:var(--ort,50%) 50%}
+.neu{clip-path:inset(0 0 0 calc(50% + (var(--x) - .5)*var(--b,20vw)))}
+.bild::after{content:"";position:absolute;top:0;bottom:0;left:calc(var(--x)*100%);width:4px;margin-left:-2px;background:var(--farbe)}
+.name{position:absolute;inset:auto 0 0;padding:14px 18px 18px;background:var(--grund);color:var(--schrift,#fff);line-height:1.3;border-top:4px solid var(--farbe);min-height:112px}
+.name b{display:block;font-family:var(--art);font-weight:400;font-size:clamp(1.35rem,1.9vw,2rem);line-height:1.08;margin-bottom:.2em}
+.spiel:focus-visible{outline:4px solid #fff;outline-offset:-4px;z-index:1}
+.hoehle{--farbe:#5ee9dc;--grund:#081619;--art:Bookman}
+.sue{--farbe:#ff3d9a;--grund:#24103f;--art:"RocknRoll One"}
+.micro{--farbe:#ff6b12;--grund:#18a0e0;--schrift:#04182a;--art:Fredoka}.micro b{font-weight:700}
+.zack{--farbe:#c4251a;--grund:#e6c587;--schrift:#2c1507;--art:"Pirata One"}.zack b{font-size:clamp(1.7rem,2.4vw,2.5rem)}
+.mad{--farbe:#d40000;--grund:#000;--art:Kanit}.mad b{font-weight:900;font-style:italic}
+footer{padding:20px clamp(16px,3vw,44px) 28px;color:#a3adbd;font-size:.95rem}
+footer a{color:inherit}
+@media(max-width:820px){
+ .reihe{flex-direction:column;min-height:0}
+ .spiel{flex:none!important;height:240px}
+ .bild{bottom:78px}.bild img{width:100%}
+ .name{min-height:0;height:82px;padding:9px 16px}
+}
+@media(prefers-reduced-motion:reduce){.spiel{transition:none}}
