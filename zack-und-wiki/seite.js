@@ -5,7 +5,7 @@
   for (let i = 0; i < 16; i++) striche += `<path d="M46 9v${i % 4 ? 5 : 9}" transform="rotate(${i * 22.5} 46 46)"/>`;
   const rahmen = `<svg viewBox="0 0 92 92" aria-hidden="true"><circle class="ring" cx="46" cy="46" r="42" fill="#f6e2b3" stroke="#b9791f" stroke-width="7"/><circle cx="46" cy="46" r="45.5" fill="none" stroke="#2c1507" stroke-width="2"/><g stroke="#5a2f12" stroke-width="2.5">${striche}</g><g class="nadel"><path d="M46 13l8 33H38z" fill="#c4251a"/><path d="M46 79l8-33H38z" fill="#2c1507"/></g><circle cx="46" cy="46" r="5" fill="#f2b632" stroke="#2c1507" stroke-width="2"/></svg>`;
   const el = document.getElementById('vergleich'), knoepfe = document.querySelectorAll('.szenen button');
-  const v = new Vergleich(el, { lupe: false, rahmen, links: 'Wie auf der Wii', rechts: 'Auf dem PC' });
+  const v = new Vergleich(el, { lupe: false, rahmen, ...(document.documentElement.lang === 'en' ? { links: 'As on the Wii', rechts: 'On PC' } : { links: 'Wie auf der Wii', rechts: 'Auf dem PC' }) });
   v.szenen(knoepfe);
   v.auftritt(+knoepfe[0].dataset.x, +knoepfe[0].dataset.y);
 

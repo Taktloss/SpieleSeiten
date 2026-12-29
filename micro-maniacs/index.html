@@ -1,75 +1,77 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Micro Maniacs: PlayStation gegen PC</title>
-<meta name="description" content="Das Rennspiel Micro Maniacs von 2000 läuft als echtes PC-Programm, mit scharfem Bild, Online-Rennen und eigenem Strecken-Editor.">
+<title>Micro Maniacs: PlayStation versus PC</title>
+<meta name="description" content="The 2000 racing game Micro Maniacs runs as a real PC program with a sharp picture, online races and its own track editor.">
 <meta name="theme-color" content="#18a0e0">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23fff'/%3E%3Cpath d='M4 4h8v8H4zM20 4h8v8h-8zM12 12h8v8h-8zM4 20h8v8H4zM20 20h8v8h-8z' fill='%2312264a'/%3E%3C/svg%3E">
+<link rel="alternate" hreflang="en" href="https://taktloss.github.io/SpieleSeiten/micro-maniacs/">
+<link rel="alternate" hreflang="de" href="https://taktloss.github.io/SpieleSeiten/micro-maniacs/de.html">
 <link rel="stylesheet" href="../gemeinsam/vergleich.css">
 <link rel="stylesheet" href="stil.css">
 </head>
 <body>
+<nav class="leiste"><a href="../">All games</a><a href="de.html" hreflang="de" lang="de">Deutsch</a></nav>
 <main>
 <section class="tisch">
   <div class="spalte">
     <h1>Micro Maniacs</h1>
-    <p>Das Rennspiel mit den Winzlingen, im Jahr 2000 auf der PlayStation, läuft jetzt direkt auf dem PC. Schärfer, breiter und online mit bis zu acht Leuten.</p>
-    <a class="knopf" href="#laden">Herunterladen</a>
-    <div class="szenen" role="group" aria-label="Strecke wählen">
-      <button type="button" aria-pressed="true" data-bild="terrasse" data-x=".5" data-y=".76" data-text="Kleine Figur auf einer Terrasse aus roten Ziegeln, die Bahn ist aus Krümeln gestreut"><img src="bilder/terrasse-klein.webp" alt="" width="360" height="270">Terrasse</button>
-      <button type="button" aria-pressed="false" data-bild="maus" data-x=".5" data-y=".76" data-text="Kleine Figur im gläsernen Mäuselabyrinth"><img src="bilder/maus-klein.webp" alt="" width="360" height="270">Mäuselabyrinth</button>
-      <button type="button" aria-pressed="false" data-bild="party" data-x=".5" data-y=".76" data-text="Kleine Figur auf einem Tisch mit Luftschlangen"><img src="bilder/party-klein.webp" alt="" width="360" height="270">Partytisch</button>
-      <button type="button" aria-pressed="false" data-bild="bad" data-x=".5" data-y=".76" data-text="Kleine Figur auf dem Rand einer grünen Badewanne"><img src="bilder/bad-klein.webp" alt="" width="360" height="270">Badewanne</button>
-      <button type="button" aria-pressed="false" data-bild="garten" data-x=".5" data-y=".76" data-text="Kleine Figur unter einer Topfpflanze auf Holzbohlen"><img src="bilder/garten-klein.webp" alt="" width="360" height="270">Topfpflanze</button>
-      <button type="button" aria-pressed="false" data-bild="platte" data-x=".68" data-y=".76" data-text="Kleine Figur auf Parkett neben einer riesigen Konservendose"><img src="bilder/platte-klein.webp" alt="" width="360" height="270">Wohnzimmer</button>
+    <p>The tiny racers from the PlayStation in 2000 now run directly on your PC. Sharper, wider and online with up to eight people.</p>
+    <a class="knopf" href="#laden">Download</a>
+    <div class="szenen" role="group" aria-label="Choose a track">
+      <button type="button" aria-pressed="true" data-bild="terrasse" data-x=".5" data-y=".76" data-text="Tiny figure on a red brick patio, the track is marked out in crumbs"><img src="bilder/terrasse-klein.webp" alt="" width="360" height="270">Patio</button>
+      <button type="button" aria-pressed="false" data-bild="maus" data-x=".5" data-y=".76" data-text="Tiny figure in a glass mouse maze"><img src="bilder/maus-klein.webp" alt="" width="360" height="270">Mouse maze</button>
+      <button type="button" aria-pressed="false" data-bild="party" data-x=".5" data-y=".76" data-text="Tiny figure on a table with paper streamers"><img src="bilder/party-klein.webp" alt="" width="360" height="270">Party table</button>
+      <button type="button" aria-pressed="false" data-bild="bad" data-x=".5" data-y=".76" data-text="Tiny figure on the rim of a green bathtub"><img src="bilder/bad-klein.webp" alt="" width="360" height="270">Bathtub</button>
+      <button type="button" aria-pressed="false" data-bild="garten" data-x=".5" data-y=".76" data-text="Tiny figure under a potted plant on wooden boards"><img src="bilder/garten-klein.webp" alt="" width="360" height="270">Potted plant</button>
+      <button type="button" aria-pressed="false" data-bild="platte" data-x=".68" data-y=".76" data-text="Tiny figure on a wooden floor next to a giant tin can"><img src="bilder/platte-klein.webp" alt="" width="360" height="270">Living room</button>
     </div>
   </div>
   <div class="bahn">
     <svg class="strecke" aria-hidden="true"><path class="rand"/><path class="belag"/><path class="mitte"/><g class="ziel"></g><circle class="murmel" r="13"/></svg>
     <div class="vergleich" id="vergleich">
-      <img class="v-alt" src="bilder/terrasse-original.webp" alt="Kleine Figur auf einer Terrasse aus roten Ziegeln, die Bahn ist aus Krümeln gestreut" width="1440" height="1080">
+      <img class="v-alt" src="bilder/terrasse-original.webp" alt="Tiny figure on a red brick patio, the track is marked out in crumbs" width="1440" height="1080">
       <img class="v-neu" src="bilder/terrasse-verbessert.webp" alt="" width="1440" height="1080">
     </div>
   </div>
 </section>
 
 <section class="neues">
-  <h2>Neue Schuhe für ein altes Rennen</h2>
+  <h2>New shoes for an old race</h2>
   <dl>
-    <div><dt>Scharfe Strecken</dt><dd>Mehr Bildpunkte, und das Spiel vergrößert seine eigenen Texturen beim Fahren. Mit <kbd>F4</kbd> schaltest du um und siehst den Unterschied sofort.</dd></div>
-    <div><dt>Online fahren</dt><dd>Rennen über das Internet oder zu acht an einem Rechner.</dd></div>
-    <div><dt>Breitbild</dt><dd>16:9 zeigt links und rechts mehr von der Strecke.</dd></div>
-    <div><dt>Weichere Bewegung</dt><dd>Zwischenbilder für schnelle Bildschirme. Das ist noch ein Versuch und geht nicht in Online-Rennen.</dd></div>
-    <div><dt>Bild wie früher</dt><dd>Wer mag, holt sich den Röhrenfernseher mit einem Filter zurück.</dd></div>
+    <div><dt>Sharp tracks</dt><dd>More pixels, and the game enlarges its own textures as you race. Press <kbd>F4</kbd> to switch and see the difference straight away.</dd></div>
+    <div><dt>Race online</dt><dd>Race over the internet, or with eight players on one computer.</dd></div>
+    <div><dt>Widescreen</dt><dd>16:9 shows more of the track on the left and right.</dd></div>
+    <div><dt>Smoother movement</dt><dd>In-between frames for fast screens. This is still an experiment and does not work in online races.</dd></div>
+    <div><dt>The old look</dt><dd>A filter brings back the tube TV if you miss it.</dd></div>
   </dl>
 </section>
 
 <section class="editor">
   <div>
-    <h2>Bau deine eigene Strecke</h2>
-    <p>Der Strecken-Editor läuft im Browser. Du zeichnest eine Bahn, stellst Hindernisse, Häuser und Bäume auf und fährst sie danach im Spiel. Auch Brücken gehen, und die Computergegner weichen den Hindernissen aus.</p>
-    <p><a href="https://github.com/Taktloss/MicroManRecomp/blob/master/docs/strecken-editor.md">Zur Anleitung des Strecken-Editors</a></p>
+    <h2>Build your own track</h2>
+    <p>The track editor runs in your browser. Draw a track, place obstacles, houses and trees, then race it in the game. Bridges work too, and the computer opponents steer around obstacles.</p>
+    <p><a href="https://github.com/Taktloss/MicroManRecomp/blob/master/docs/strecken-editor.md">Read the track editor guide</a> (in German)</p>
   </div>
-  <img src="bilder/editor.webp" width="1440" height="800" loading="lazy" alt="Strecken-Editor mit einer Bahn von oben und in 3D">
+  <img src="bilder/editor.webp" width="1440" height="800" loading="lazy" alt="Track editor showing a track from above and in 3D">
 </section>
 
 <section class="start" id="laden">
-  <h2>Auf die Plätze</h2>
+  <h2>On your marks</h2>
   <ol>
-    <li><b>Disc bereitlegen.</b> Du brauchst deine eigene europäische PlayStation-Disc als Abbild (CUE und BIN). Vom Spiel ist nichts enthalten.</li>
-    <li><b>Paket laden.</b> Es gibt eins für Windows, eins für Linux und eins für neuere Macs.</li>
-    <li><b>Starten.</b> Das Programm baut das Spiel aus deiner Disc. Beim ersten Mal dauert das ein paar Minuten.</li>
+    <li><b>Get your disc ready.</b> You need an image of your own European PlayStation disc (CUE and BIN). Nothing from the game is included.</li>
+    <li><b>Download the package.</b> There is one for Windows, one for Linux and one for newer Macs.</li>
+    <li><b>Start it.</b> The program builds the game from your disc. The first time takes a few minutes.</li>
   </ol>
-  <a class="knopf" href="https://github.com/Taktloss/MicroManRecomp/releases/latest">Zum Download</a>
-  <p>Anleitung und Quelltext liegen auf <a href="https://github.com/Taktloss/MicroManRecomp">GitHub</a>. Die HD-Texturen brauchen OpenGL, das ist von Haus aus eingestellt.</p>
+  <a class="knopf" href="https://github.com/Taktloss/MicroManRecomp/releases/latest">Go to the download</a>
+  <p>The guide and source code are on <a href="https://github.com/Taktloss/MicroManRecomp">GitHub</a>. The HD textures need OpenGL, which is the default setting.</p>
 </section>
 </main>
 <footer>
-  <p><a href="../">Alle Spiele</a></p>
-  <p>Ein Fanprojekt ohne Verbindung zu Codemasters oder Sony. Die Bilder sind eigene Aufnahmen aus dem laufenden Spiel: links in der Auflösung der PlayStation, rechts mit feinerem Bild und vergrößerten Texturen, beides im selben Moment.</p>
-  <p>Diese Seite speichert nichts und lädt nichts von fremden Servern. <a href="schrift/LIZENZ.txt">Schrift</a>, <a href="../gemeinsam/anime-LIZENZ.txt">anime.js</a></p>
+  <p>A fan project with no connection to Codemasters or Sony. The pictures were taken in the running game: on the left at PlayStation resolution, on the right with a finer picture and enlarged textures, both at the same moment.</p>
+  <p>This page stores nothing and loads nothing from other servers. <a href="schrift/LIZENZ.txt">Font</a>, <a href="../gemeinsam/anime-LIZENZ.txt">anime.js</a></p>
 </footer>
 <script src="../gemeinsam/anime.js"></script>
 <script src="../gemeinsam/vergleich.js"></script>

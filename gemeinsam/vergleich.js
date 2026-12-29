@@ -4,14 +4,16 @@
   const ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const grenze = (v, a, b) => Math.min(b, Math.max(a, v));
 
+  const de = document.documentElement.lang !== 'en';
+
   window.Vergleich = class {
-    constructor(el, { zoom = 3, rahmen = '', lupe = true, links = 'Original', rechts = 'Verbessert' } = {}) {
+    constructor(el, { zoom = 3, rahmen = '', lupe = true, links = 'Original', rechts = de ? 'Verbessert' : 'Improved' } = {}) {
       this.el = el; this.zoom = zoom; this.mitLupe = lupe; this.namen = [links, rechts]; this.x = .5; this.y = .5; this.lauf = null; this.nr = 0;
       this.alt = el.querySelector('.v-alt'); this.neu = el.querySelector('.v-neu');
       el.insertAdjacentHTML('beforeend',
         `<div class="v-kante"></div>
          <span class="v-schild links">${links}</span><span class="v-schild rechts">${rechts}</span>
-         <div class="v-lupe" role="slider" tabindex="0" aria-label="Vergleich: links ${links}, rechts ${rechts}"
+         <div class="v-lupe" role="slider" tabindex="0" aria-label="${de ? `Vergleich: links ${links}, rechts ${rechts}` : `Comparison: ${links} on the left, ${rechts} on the right`}"
               aria-valuemin="0" aria-valuemax="100">${lupe ? '<div class="v-glas"><i class="g-alt"></i><i class="g-neu"></i></div>' : ''}${rahmen}</div>`);
       this.lupe = el.querySelector('.v-lupe');
       this.gAlt = el.querySelector('.g-alt'); this.gNeu = el.querySelector('.g-neu');

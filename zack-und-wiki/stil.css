@@ -19,7 +19,7 @@ header{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between
 h1{font-size:clamp(3.6rem,8.6vw,7.4rem);color:var(--gold);text-shadow:0 4px 0 #6b2c05,0 7px 0 #1b0b02}
 header p{max-width:25em;padding-bottom:.6em}
 header a{color:var(--gold);font-weight:700}
-.rahmen{max-width:min(1300px,calc((100svh - 300px)*16/9));padding:16px;background:linear-gradient(135deg,#d99a35,#8c5212 40%,#e5b04c 60%,#7c450d);box-shadow:0 0 0 5px #1b0b02,0 18px 34px #0009;border-radius:6px}
+.rahmen{max-width:min(1300px,calc((100svh - 338px)*16/9));padding:16px;background:linear-gradient(135deg,#d99a35,#8c5212 40%,#e5b04c 60%,#7c450d);box-shadow:0 0 0 5px #1b0b02,0 18px 34px #0009;border-radius:6px}
 .vergleich{--seiten:16/9;--kante:var(--hell);overflow:clip;box-shadow:0 0 0 4px #1b0b02}
 .vergleich>.v-alt{image-rendering:auto}
 .v-kante{width:6px;margin-left:-3px;background:repeating-linear-gradient(170deg,#f3dfae 0 7px,#a97b3c 7px 11px);box-shadow:0 0 0 1.5px #1b0b02}
@@ -57,6 +57,9 @@ header a{color:var(--gold);font-weight:700}
 .karte :focus-visible{outline-color:var(--meer)}
 footer{padding:30px var(--rand) 46px;font-size:1.08rem;color:#e3cda3}
 footer p{max-width:60em}footer p+p{margin-top:.5em}
+
+/* Leiste ganz oben: zur Übersicht und zur anderen Sprache */
+.leiste{display:flex;justify-content:space-between;padding:7px var(--rand);font-size:1rem;line-height:24px;background:#1b0b02;color:var(--hell)}
 
 @media(max-width:820px){
  header{display:block}

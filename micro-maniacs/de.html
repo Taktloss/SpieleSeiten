@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Micro Maniacs: PlayStation gegen PC</title>
+<meta name="description" content="Das Rennspiel Micro Maniacs von 2000 läuft als echtes PC-Programm, mit scharfem Bild, Online-Rennen und eigenem Strecken-Editor.">
+<meta name="theme-color" content="#18a0e0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23fff'/%3E%3Cpath d='M4 4h8v8H4zM20 4h8v8h-8zM12 12h8v8h-8zM4 20h8v8H4zM20 20h8v8h-8z' fill='%2312264a'/%3E%3C/svg%3E">
+<link rel="alternate" hreflang="en" href="https://taktloss.github.io/SpieleSeiten/micro-maniacs/">
+<link rel="alternate" hreflang="de" href="https://taktloss.github.io/SpieleSeiten/micro-maniacs/de.html">
+<link rel="stylesheet" href="../gemeinsam/vergleich.css">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<nav class="leiste"><a href="../de.html">Alle Spiele</a><a href="./" hreflang="en" lang="en">English</a></nav>
+<main>
+<section class="tisch">
+  <div class="spalte">
+    <h1>Micro Maniacs</h1>
+    <p>Das Rennspiel mit den Winzlingen, im Jahr 2000 auf der PlayStation, läuft jetzt direkt auf dem PC. Schärfer, breiter und online mit bis zu acht Leuten.</p>
+    <a class="knopf" href="#laden">Herunterladen</a>
+    <div class="szenen" role="group" aria-label="Strecke wählen">
+      <button type="button" aria-pressed="true" data-bild="terrasse" data-x=".5" data-y=".76" data-text="Kleine Figur auf einer Terrasse aus roten Ziegeln, die Bahn ist aus Krümeln gestreut"><img src="bilder/terrasse-klein.webp" alt="" width="360" height="270">Terrasse</button>
+      <button type="button" aria-pressed="false" data-bild="maus" data-x=".5" data-y=".76" data-text="Kleine Figur im gläsernen Mäuselabyrinth"><img src="bilder/maus-klein.webp" alt="" width="360" height="270">Mäuselabyrinth</button>
+      <button type="button" aria-pressed="false" data-bild="party" data-x=".5" data-y=".76" data-text="Kleine Figur auf einem Tisch mit Luftschlangen"><img src="bilder/party-klein.webp" alt="" width="360" height="270">Partytisch</button>
+      <button type="button" aria-pressed="false" data-bild="bad" data-x=".5" data-y=".76" data-text="Kleine Figur auf dem Rand einer grünen Badewanne"><img src="bilder/bad-klein.webp" alt="" width="360" height="270">Badewanne</button>
+      <button type="button" aria-pressed="false" data-bild="garten" data-x=".5" data-y=".76" data-text="Kleine Figur unter einer Topfpflanze auf Holzbohlen"><img src="bilder/garten-klein.webp" alt="" width="360" height="270">Topfpflanze</button>
+      <button type="button" aria-pressed="false" data-bild="platte" data-x=".68" data-y=".76" data-text="Kleine Figur auf Parkett neben einer riesigen Konservendose"><img src="bilder/platte-klein.webp" alt="" width="360" height="270">Wohnzimmer</button>
+    </div>
+  </div>
+  <div class="bahn">
+    <svg class="strecke" aria-hidden="true"><path class="rand"/><path class="belag"/><path class="mitte"/><g class="ziel"></g><circle class="murmel" r="13"/></svg>
+    <div class="vergleich" id="vergleich">
+      <img class="v-alt" src="bilder/terrasse-original.webp" alt="Kleine Figur auf einer Terrasse aus roten Ziegeln, die Bahn ist aus Krümeln gestreut" width="1440" height="1080">
+      <img class="v-neu" src="bilder/terrasse-verbessert.webp" alt="" width="1440" height="1080">
+    </div>
+  </div>
+</section>
+
+<section class="neues">
+  <h2>Neue Schuhe für ein altes Rennen</h2>
+  <dl>
+    <div><dt>Scharfe Strecken</dt><dd>Mehr Bildpunkte, und das Spiel vergrößert seine eigenen Texturen beim Fahren. Mit <kbd>F4</kbd> schaltest du um und siehst den Unterschied sofort.</dd></div>
+    <div><dt>Online fahren</dt><dd>Rennen über das Internet oder zu acht an einem Rechner.</dd></div>
+    <div><dt>Breitbild</dt><dd>16:9 zeigt links und rechts mehr von der Strecke.</dd></div>
+    <div><dt>Weichere Bewegung</dt><dd>Zwischenbilder für schnelle Bildschirme. Das ist noch ein Versuch und geht nicht in Online-Rennen.</dd></div>
+    <div><dt>Bild wie früher</dt><dd>Wer mag, holt sich den Röhrenfernseher mit einem Filter zurück.</dd></div>
+  </dl>
+</section>
+
+<section class="editor">
+  <div>
+    <h2>Bau deine eigene Strecke</h2>
+    <p>Der Strecken-Editor läuft im Browser. Du zeichnest eine Bahn, stellst Hindernisse, Häuser und Bäume auf und fährst sie danach im Spiel. Auch Brücken gehen, und die Computergegner weichen den Hindernissen aus.</p>
+    <p><a href="https://github.com/Taktloss/MicroManRecomp/blob/master/docs/strecken-editor.md">Zur Anleitung des Strecken-Editors</a></p>
+  </div>
+  <img src="bilder/editor.webp" width="1440" height="800" loading="lazy" alt="Strecken-Editor mit einer Bahn von oben und in 3D">
+</section>
+
+<section class="start" id="laden">
+  <h2>Auf die Plätze</h2>
+  <ol>
+    <li><b>Disc bereitlegen.</b> Du brauchst deine eigene europäische PlayStation-Disc als Abbild (CUE und BIN). Vom Spiel ist nichts enthalten.</li>
+    <li><b>Paket laden.</b> Es gibt eins für Windows, eins für Linux und eins für neuere Macs.</li>
+    <li><b>Starten.</b> Das Programm baut das Spiel aus deiner Disc. Beim ersten Mal dauert das ein paar Minuten.</li>
+  </ol>
+  <a class="knopf" href="https://github.com/Taktloss/MicroManRecomp/releases/latest">Zum Download</a>
+  <p>Anleitung und Quelltext liegen auf <a href="https://github.com/Taktloss/MicroManRecomp">GitHub</a>. Die HD-Texturen brauchen OpenGL, das ist von Haus aus eingestellt.</p>
+</section>
+</main>
+<footer>
+  <p>Ein Fanprojekt ohne Verbindung zu Codemasters oder Sony. Die Bilder sind eigene Aufnahmen aus dem laufenden Spiel: links in der Auflösung der PlayStation, rechts mit feinerem Bild und vergrößerten Texturen, beides im selben Moment.</p>
+  <p>Diese Seite speichert nichts und lädt nichts von fremden Servern. <a href="schrift/LIZENZ.txt">Schrift</a>, <a href="../gemeinsam/anime-LIZENZ.txt">anime.js</a></p>
+</footer>
+<script src="../gemeinsam/anime.js"></script>
+<script src="../gemeinsam/vergleich.js"></script>
+<script src="seite.js"></script>
+</body>
+</html>

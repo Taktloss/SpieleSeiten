@@ -12,6 +12,7 @@ h1,p{margin:0}
 header{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px 48px;padding:30px clamp(16px,3vw,44px) 24px}
 h1{font:800 clamp(2.2rem,4.4vw,3.9rem)/1 "Red Hat Display",sans-serif;letter-spacing:-.03em}
 header p{max-width:34em;color:#b4bdcc}
+.sprache{color:inherit;text-underline-offset:.18em}
 .reihe{flex:1;display:flex;min-height:520px;gap:4px}
 .spiel{--x:.5;position:relative;flex:1 1 0;min-width:0;overflow:hidden;color:#fff;text-decoration:none;transition:flex-grow .5s cubic-bezier(.2,.8,.2,1);background:#000}
 .spiel:is(:hover,:focus-visible){flex-grow:2.3}

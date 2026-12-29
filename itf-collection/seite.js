@@ -13,10 +13,14 @@
   const feld = document.querySelector('.hammer'), du = feld.querySelector('.du'), com = feld.querySelector('.com');
   const zeit = feld.querySelector('.zeit'), ruf = feld.querySelector('.ruf'), los = feld.querySelector('.los'), fuesse = [...feld.querySelectorAll('.fuss')];
   du.innerHTML = com.innerHTML = figur;
-  const QUALI = 12.5, komma = s => s.toFixed(2).replace('.', ',');
+  const en = document.documentElement.lang === 'en';
+  const T = en
+    ? { nochmal: 'Try again', neu: 'Restart', plaetze: 'On your marks', fertig: 'Set', los: 'Go!', fehl: 'False start! Wait for “Go!”.', ja: z => `${z} seconds, qualified!`, nein: z => `${z} seconds, not enough yet.` }
+    : { nochmal: 'Noch einmal', neu: 'Neu starten', plaetze: 'Auf die Plätze', fertig: 'Fertig', los: 'Los!', fehl: 'Fehlstart! Warte auf „Los!“.', ja: z => `${z} Sekunden, qualifiziert!`, nein: z => `${z} Sekunden, das reicht noch nicht.` };
+  const QUALI = 12.5, komma = s => en ? s.toFixed(2) : s.toFixed(2).replace('.', ',');
   let phase = 'bereit', weg = 0, tempo = 0, letzter = -1, beginn = 0, vorher = 0, uhr = 0, bild = 0;
   const stelle = (e, m) => { e.style.setProperty('--m', Math.min(1, m / 100)); e.classList.toggle('schritt', m > 0 && m < 100 && Math.floor(m / 1.7) % 2 === 1); };
-  const ende = text => { phase = 'bereit'; clearTimeout(uhr); cancelAnimationFrame(bild); ruf.textContent = text; los.textContent = 'Noch einmal'; };
+  const ende = text => { phase = 'bereit'; clearTimeout(uhr); cancelAnimationFrame(bild); ruf.textContent = text; los.textContent = T.nochmal; };
   const laufe = t => {
     const dt = Math.min(.1, (t - vorher) / 1000), s = (t - beginn) / 1000; vorher = t;
     // Ohne Drücken trabt der Läufer nur, wie im Spiel; jeder Wechsel gibt Schwung, der wieder nachlässt
@@ -28,22 +32,22 @@
       zeit.textContent = komma(z);
       // verglichen wird, was auf der Tafel steht
       const q = Math.round(z * 100) <= QUALI * 100;
-      return ende(q ? `${komma(z)} Sekunden, qualifiziert!` : `${komma(z)} Sekunden, das reicht noch nicht.`);
+      return ende(q ? T.ja(komma(z)) : T.nein(komma(z)));
     }
     zeit.textContent = komma(s);
     bild = requestAnimationFrame(laufe);
   };
   const starte = () => {
     clearTimeout(uhr); cancelAnimationFrame(bild);
-    weg = tempo = 0; letzter = -1; stelle(du, 0); stelle(com, 0); zeit.textContent = '0,00';
-    phase = 'warten'; los.textContent = 'Neu starten'; ruf.textContent = 'Auf die Plätze';
+    weg = tempo = 0; letzter = -1; stelle(du, 0); stelle(com, 0); zeit.textContent = komma(0);
+    phase = 'warten'; los.textContent = T.neu; ruf.textContent = T.plaetze;
     uhr = setTimeout(() => {
-      ruf.textContent = 'Fertig';
-      uhr = setTimeout(() => { phase = 'lauf'; ruf.textContent = 'Los!'; tempo = 4; beginn = vorher = performance.now(); bild = requestAnimationFrame(laufe); }, 900 + Math.random() * 1000);
+      ruf.textContent = T.fertig;
+      uhr = setTimeout(() => { phase = 'lauf'; ruf.textContent = T.los; tempo = 4; beginn = vorher = performance.now(); bild = requestAnimationFrame(laufe); }, 900 + Math.random() * 1000);
     }, 1300);
   };
   const tritt = f => {
-    if (phase === 'warten') return ende('Fehlstart! Warte auf „Los!“.');
+    if (phase === 'warten') return ende(T.fehl);
     if (phase !== 'lauf' || f === letzter) return;
     letzter = f; tempo = Math.min(13.9, tempo + .55);
   };

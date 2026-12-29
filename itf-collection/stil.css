@@ -68,6 +68,9 @@ kbd{font:inherit;padding:0 .3em}
 footer{background:var(--nacht);padding:40px var(--rand) 44px;font-size:.98rem}
 footer p{max-width:62em}footer p+p{margin-top:.6em}
 
+/* Leiste ganz oben: zur Übersicht und zur anderen Sprache */
+.leiste{display:flex;justify-content:space-between;padding:7px var(--rand);font-size:1rem;line-height:24px;background:var(--nacht);color:#fff}
+
 @media(max-width:1180px){.arena{grid-template-columns:minmax(0,1fr)}
  .szenen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-left:0;border-top:var(--linie)}.szenen h2{grid-column:1/-1;border-top:3px solid #fff}.szenen h2:first-child{border-top:0}
  .szenen button+button{border-left:3px solid #fff}
