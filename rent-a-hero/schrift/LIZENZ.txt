@@ -1,0 +1,4 @@
+Die Schriften sind auf lateinische Zeichen gekürzt und als WOFF2 gespeichert.
+
+- URW C059 Bold (`c059-bold.woff2`): GNU AGPL 3.0 mit Ausnahme für Dokumente, Quelle: https://github.com/ArtifexSoftware/urw-base35-fonts
+- Alegreya Sans: siehe ../zack-und-wiki/schrift/LIZENZ.txt

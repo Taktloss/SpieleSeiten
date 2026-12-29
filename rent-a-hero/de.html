@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rent-A-Hero auf dem PC von heute</title>
+<meta name="description" content="Das Adventure Rent-A-Hero von neo Software läuft direkt auf Windows und Linux, mit glatterem Bild und einer Hilfe, die alles Anklickbare zeigt.">
+<meta name="theme-color" content="#0e2f33">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 4h26v24l-4-5-4 5-5-5-4 5-4-5-5 5z' fill='%23ffc13b'/%3E%3Cpath d='M9 10h14M9 16h9' stroke='%23221307' stroke-width='3.5'/%3E%3C/svg%3E">
+<link rel="alternate" hreflang="en" href="https://taktloss.github.io/SpieleSeiten/rent-a-hero/">
+<link rel="alternate" hreflang="de" href="https://taktloss.github.io/SpieleSeiten/rent-a-hero/de.html">
+<link rel="stylesheet" href="../gemeinsam/vergleich.css">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<nav class="leiste"><a href="../de.html">Alle Spiele</a><a href="./" hreflang="en" lang="en">English</a></nav>
+<main>
+<section class="buehne">
+  <img id="szene" src="bilder/kneipe.webp" alt="Rodrigo sitzt in der Kneipe einem grimmigen Kerl gegenüber" width="1280" height="720">
+  <div class="aushang">
+    <h1><span>Rent-</span><span>A-Hero</span></h1>
+    <p class="zu">Held zu vermieten</p>
+    <p>Rodrigo rettet Prinzessinnen gegen Bezahlung. Ab sofort auch direkt auf deinem Windows- oder Linux-PC.</p>
+    <a class="knopf" href="#laden">Herunterladen</a>
+    <div class="zettel" role="group" aria-label="Szene wählen">
+      <button type="button" aria-pressed="true" data-bild="kneipe" data-text="Rodrigo sitzt in der Kneipe einem grimmigen Kerl gegenüber"><span>Kneipe</span></button>
+      <button type="button" aria-pressed="false" data-bild="drache" data-text="Rodrigo steht im Wald vor einem orangefarbenen Drachen"><span>Drache</span></button>
+      <button type="button" aria-pressed="false" data-bild="schaedel" data-text="Rodrigo vor einem riesigen Drachenschädel in der Abendsonne"><span>Schädel</span></button>
+      <button type="button" aria-pressed="false" data-bild="karten" data-text="Drei finstere Gestalten und Rodrigo an einem Tisch im Dunkeln"><span>Räuber</span></button>
+      <button type="button" aria-pressed="false" data-bild="kerker" data-text="Rodrigo und eine Frau im roten Kleid im Kerker, Licht fällt durch ein Loch"><span>Kerker</span></button>
+      <button type="button" aria-pressed="false" data-bild="strand" data-text="Hütte unter Palmen am Strand, daneben ein Drache"><span>Strand</span></button>
+    </div>
+  </div>
+</section>
+
+<section class="hilfe">
+  <div class="text">
+    <h2>Was kann man hier anklicken?</h2>
+    <p>Halte <kbd>Tab</kbd> gedrückt, und das Spiel zeigt es dir, gleich mit Namen. Beim Loslassen ist alles wieder weg.</p>
+    <p>Das Spiel von damals konnte das nicht. Zieh am Schild und schau dich in Louis’ Büro um.</p>
+  </div>
+  <div class="vergleich" id="vergleich">
+    <img class="v-alt" src="bilder/hilfe-ohne.webp" alt="Louis’ Büro mit Küche, Truhe und Blumen" width="1280" height="720">
+    <img class="v-neu" src="bilder/hilfe-mit.webp" alt="" width="1280" height="720">
+  </div>
+</section>
+
+<section class="miete">
+  <h2>Was im Mietpreis drin ist</h2>
+  <dl>
+    <div><dt>Das ganze Abenteuer</dt><dd>Ein automatischer Test spielt vom Anfang bis zum Abspann alles fehlerfrei durch.</dd></div>
+    <div><dt>Glattere Kanten</dt><dd>Auf Wunsch wird das Bild sauber vergrößert, oder es sieht aus wie auf einem Röhrenmonitor. <kbd>Alt</kbd> + <kbd>F</kbd> schaltet mitten im Spiel um.</dd></div>
+    <div><dt>Lesbare Untertitel</dt><dd>Die Schrift wird auf Wunsch scharf in voller Auflösung gezeichnet statt mit groben Pixeln.</dd></div>
+    <div><dt>Deine alten Spielstände</dt><dd>Spielstände aus dem Original von damals lassen sich weiter benutzen.</dd></div>
+    <div><dt>Einfacher Start</dt><dd>Im Startmenü gibst du einmal deine beiden CDs an. Das Entpacken übernimmt das Programm.</dd></div>
+  </dl>
+</section>
+
+<section class="bilder" aria-label="Weitere Bilder">
+  <img src="bilder/hafenstadt.webp" width="1280" height="720" loading="lazy" alt="Abendsonne über den Dächern am Meer, davor vier Figuren auf dem Pflaster">
+  <img src="bilder/kloster.webp" width="1280" height="720" loading="lazy" alt="Sternwarte im Kloster mit großem Fernrohr und einem schwebenden Mönch">
+  <img src="bilder/kapitaen.webp" width="1280" height="720" loading="lazy" alt="Kajüte mit Ofen, Schwertern und einem Drachenkopf">
+</section>
+
+<section class="start" id="laden">
+  <div>
+    <h2>So mietest du ihn</h2>
+    <ol>
+      <li>Lade das Paket für dein System. Unter Windows entpackst du es, unter Linux machst du die AppImage-Datei ausführbar.</li>
+      <li>Starte das Programm und wähle unter „Datenquelle“ deine beiden CDs, als Ordner oder als Abbild.</li>
+      <li>Klick auf ein neues Spiel. Beim ersten Mal werden rund 160 MB eingerichtet.</li>
+    </ol>
+    <a class="knopf" href="https://github.com/Taktloss/RentaHeroNativ/releases/latest">Für Windows oder Linux laden</a>
+    <p>Anleitung und Quelltext liegen auf <a href="https://github.com/Taktloss/RentaHeroNativ">GitHub</a>.</p>
+  </div>
+  <div class="klein">
+    <h3>Kleingedrucktes</h3>
+    <ul>
+      <li>Vom Spiel ist nichts enthalten. Du brauchst beide CDs der deutschen Fassung.</li>
+      <li>Auf einem echten Windows-PC ist es noch nicht ausprobiert.</li>
+      <li>Unter Linux brauchst du mindestens Ubuntu 22.04 oder ein ähnlich neues System.</li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer>
+  <p>Ein Fanprojekt ohne Verbindung zu den Rechteinhabern. „Rent-A-Hero“ ist ein Spiel von neo Software. Die Bilder sind eigene Aufnahmen aus dem laufenden Spiel mit eingeschalteter Glättung.</p>
+  <p>Diese Seite speichert nichts und lädt nichts von fremden Servern. <a href="schrift/LIZENZ.txt">Schriften</a>, <a href="../gemeinsam/anime-LIZENZ.txt">anime.js</a></p>
+</footer>
+<script src="../gemeinsam/anime.js"></script>
+<script src="../gemeinsam/vergleich.js"></script>
+<script src="seite.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rent-A-Hero on today’s PC</title>
+<meta name="description" content="The adventure Rent-A-Hero by neo Software runs directly on Windows and Linux, with a smoother picture and a helper that shows everything you can click.">
+<meta name="theme-color" content="#0e2f33">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 4h26v24l-4-5-4 5-5-5-4 5-4-5-5 5z' fill='%23ffc13b'/%3E%3Cpath d='M9 10h14M9 16h9' stroke='%23221307' stroke-width='3.5'/%3E%3C/svg%3E">
+<link rel="alternate" hreflang="en" href="https://taktloss.github.io/SpieleSeiten/rent-a-hero/">
+<link rel="alternate" hreflang="de" href="https://taktloss.github.io/SpieleSeiten/rent-a-hero/de.html">
+<link rel="stylesheet" href="../gemeinsam/vergleich.css">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<nav class="leiste"><a href="../">All games</a><a href="de.html" hreflang="de" lang="de">Deutsch</a></nav>
+<main>
+<section class="buehne">
+  <img id="szene" src="bilder/kneipe.webp" alt="Rodrigo faces a grim fellow across a tavern table" width="1280" height="720">
+  <div class="aushang">
+    <h1><span>Rent-</span><span>A-Hero</span></h1>
+    <p class="zu">Hero for hire</p>
+    <p>Rodrigo rescues princesses for money. Now he does it directly on your Windows or Linux PC, too.</p>
+    <a class="knopf" href="#laden">Download</a>
+    <div class="zettel" role="group" aria-label="Choose a scene">
+      <button type="button" aria-pressed="true" data-bild="kneipe" data-text="Rodrigo faces a grim fellow across a tavern table"><span>Tavern</span></button>
+      <button type="button" aria-pressed="false" data-bild="drache" data-text="Rodrigo meets an orange dragon in the forest"><span>Dragon</span></button>
+      <button type="button" aria-pressed="false" data-bild="schaedel" data-text="Rodrigo next to a giant dragon skull at sunset"><span>Skull</span></button>
+      <button type="button" aria-pressed="false" data-bild="karten" data-text="Three shady figures and Rodrigo at a table in the dark"><span>Bandits</span></button>
+      <button type="button" aria-pressed="false" data-bild="kerker" data-text="Rodrigo and a woman in a red dress in the dungeon, light falling through a hole"><span>Dungeon</span></button>
+      <button type="button" aria-pressed="false" data-bild="strand" data-text="Hut under palm trees on the beach, next to it a dragon"><span>Beach</span></button>
+    </div>
+  </div>
+</section>
+
+<section class="hilfe">
+  <div class="text">
+    <h2>What can you click here?</h2>
+    <p>Hold <kbd>Tab</kbd> and the game shows you, names included. Let go and it all disappears again.</p>
+    <p>The original could not do that. Drag the sign and have a look around Louis’ office. The labels are in German, just like the game.</p>
+  </div>
+  <div class="vergleich" id="vergleich">
+    <img class="v-alt" src="bilder/hilfe-ohne.webp" alt="Louis’ office with a kitchen, a chest and flowers" width="1280" height="720">
+    <img class="v-neu" src="bilder/hilfe-mit.webp" alt="" width="1280" height="720">
+  </div>
+</section>
+
+<section class="miete">
+  <h2>What the rent includes</h2>
+  <dl>
+    <div><dt>The whole adventure</dt><dd>An automatic test plays everything from the start to the credits without errors.</dd></div>
+    <div><dt>Smoother edges</dt><dd>If you like, the picture is enlarged cleanly, or it looks like an old tube monitor. <kbd>Alt</kbd> + <kbd>F</kbd> switches while you play.</dd></div>
+    <div><dt>Readable subtitles</dt><dd>If you like, the text is drawn sharply in full resolution instead of coarse pixels.</dd></div>
+    <div><dt>Your old saved games</dt><dd>Saved games from the original still work.</dd></div>
+    <div><dt>Easy start</dt><dd>Tell the start menu once where your two CDs are. The program does the unpacking.</dd></div>
+  </dl>
+</section>
+
+<section class="bilder" aria-label="More pictures">
+  <img src="bilder/hafenstadt.webp" width="1280" height="720" loading="lazy" alt="Sunset over the roofs by the sea, four characters on the cobblestones">
+  <img src="bilder/kloster.webp" width="1280" height="720" loading="lazy" alt="Observatory in the monastery with a huge telescope and a floating monk">
+  <img src="bilder/kapitaen.webp" width="1280" height="720" loading="lazy" alt="Cabin with a stove, swords and a dragon head">
+</section>
+
+<section class="start" id="laden">
+  <div>
+    <h2>How to hire him</h2>
+    <ol>
+      <li>Download the package for your system. On Windows, unpack it. On Linux, make the AppImage file executable.</li>
+      <li>Start the program and choose your two CDs under “Datenquelle” (data source), as a folder or as an image.</li>
+      <li>Start a new game. The first time, about 160 MB are set up.</li>
+    </ol>
+    <a class="knopf" href="https://github.com/Taktloss/RentaHeroNativ/releases/latest">Get it for Windows or Linux</a>
+    <p>Guide and source code are on <a href="https://github.com/Taktloss/RentaHeroNativ">GitHub</a>, in German.</p>
+  </div>
+  <div class="klein">
+    <h3>The small print</h3>
+    <ul>
+      <li>The game itself is not included. You need both CDs of the German version. The English version from 1999 has not been tested.</li>
+      <li>Speech, text and start menu are in German.</li>
+      <li>It has not been tried on a real Windows PC yet.</li>
+      <li>On Linux you need at least Ubuntu 22.04 or a similarly recent system.</li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer>
+  <p>A fan project with no connection to the rights holders. “Rent-A-Hero” is a game by neo Software. The pictures were taken in the running game with smoothing switched on.</p>
+  <p>This page stores nothing and loads nothing from other servers. <a href="schrift/LIZENZ.txt">Fonts</a>, <a href="../gemeinsam/anime-LIZENZ.txt">anime.js</a></p>
+</footer>
+<script src="../gemeinsam/anime.js"></script>
+<script src="../gemeinsam/vergleich.js"></script>
+<script src="seite.js"></script>
+</body>
+</html>
