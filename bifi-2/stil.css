@@ -42,6 +42,9 @@ h1 span{display:block;font-size:.31em;line-height:1.1;letter-spacing:-.03em;colo
 .probe{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px clamp(28px,5vw,80px);align-items:center;padding:84px var(--rand)}
 .probe h2{font-size:clamp(2.4rem,5.4vw,5rem);line-height:.98;color:var(--gelb)}
 .probe p+p{margin-top:1em}
+.menue{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px clamp(28px,5vw,80px);align-items:center;padding:76px var(--rand);background:#0e0c20}
+.menue h2{margin-bottom:.6em}.menue p+p{margin-top:1em}
+.menue img{display:block;width:100%;height:auto}
 .neu{background:var(--stein);color:#0e0c20;padding:76px var(--rand) 84px}
 .neu dl{display:grid;grid-template-columns:1fr 1fr;gap:40px clamp(30px,6vw,100px);margin-top:40px}
 .neu dt{font-size:1.65rem;margin-bottom:.4em}.neu dd{max-width:32em}
@@ -60,7 +63,7 @@ footer p{max-width:62em}footer p+p{margin-top:.6em}
  .schacht{max-width:none;padding:0 0 8px}
  .lobby .text{padding-inline:var(--rand)}
  h1{font-size:clamp(4rem,21vw,6.4rem)}
- .probe,.start{grid-template-columns:minmax(0,1fr);padding-block:56px}
+ .probe,.start,.menue{grid-template-columns:minmax(0,1fr);padding-block:56px}
  .neu{padding-block:56px}.neu dl{grid-template-columns:1fr;gap:28px}
  .bilder{grid-template-columns:1fr}
 }
