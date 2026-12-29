@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bazooka Sue: 1996 und heute</title>
+<meta name="description" content="Das Adventure Bazooka Sue von 1996 läuft direkt auf Linux und Windows. Mit Vergleich: Original gegen geglättetes Bild.">
+<meta name="theme-color" content="#24103f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 0l4 8 8-4-3 8 7 4-7 4 3 8-8-4-4 8-4-8-8 4 3-8-7-4 7-4-3-8 8 4z' fill='%23ff3d9a' stroke='%23160826' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../gemeinsam/vergleich.css">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<main>
+<section class="titelblatt">
+  <header>
+    <h1><span>Bazooka</span> <span>Sue</span></h1>
+    <p class="kasten">Das Adventure von 1996 läuft jetzt direkt auf deinem PC, ohne DOSBox. <a href="#laden">Herunterladen</a></p>
+  </header>
+  <div class="panel gross">
+    <div class="vergleich" id="vergleich">
+      <img class="v-alt" src="bilder/stadt-original.webp" alt="Stadtplatz mit Friseur, Hotel, Rathaus und U-Bahn-Schild" width="1280" height="720">
+      <img class="v-neu" src="bilder/stadt-verbessert.webp" alt="" width="2560" height="1440">
+    </div>
+  </div>
+  <div class="unter">
+    <p>Zieh die Rakete über das Bild. Tippst du sie an, wird sie zum Zielfernrohr und zeigt dir jedes Pixel.</p>
+    <button class="lupenknopf" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 1v8M12 15v8M1 12h8M15 12h8"/></svg>Zielfernrohr</button>
+  </div>
+  <div class="szenen" role="group" aria-label="Szene wählen">
+    <button type="button" aria-pressed="true" data-bild="stadt" data-x=".5" data-y=".62" data-text="Stadtplatz mit Friseur, Hotel, Rathaus und U-Bahn-Schild"><img src="bilder/stadt-klein.webp" alt="" width="360" height="203">Stadtplatz</button>
+    <button type="button" aria-pressed="false" data-bild="kino" data-x=".22" data-y=".52" data-text="Das Kino Roxy, daneben eine Kirche im Grünen"><img src="bilder/kino-klein.webp" alt="" width="360" height="203">Kino</button>
+    <button type="button" aria-pressed="false" data-bild="laden" data-x=".3" data-y=".5" data-text="Ladenstraße mit Vogelhandlung und Apotheke"><img src="bilder/laden-klein.webp" alt="" width="360" height="203">Ladenstraße</button>
+    <button type="button" aria-pressed="false" data-bild="hafen" data-x=".43" data-y=".55" data-text="Steg im Hafen mit einem Angler"><img src="bilder/hafen-klein.webp" alt="" width="360" height="203">Hafen</button>
+    <button type="button" aria-pressed="false" data-bild="buehne" data-x=".62" data-y=".45" data-text="Konzertbühne mit Lautsprechern, davor eine Theke"><img src="bilder/buehne-klein.webp" alt="" width="360" height="203">Bühne</button>
+    <button type="button" aria-pressed="false" data-bild="friedhof" data-x=".56" data-y=".55" data-text="Friedhof im Dschungel mit schiefen Grabsteinen"><img src="bilder/friedhof-klein.webp" alt="" width="360" height="203">Friedhof</button>
+  </div>
+</section>
+
+<section class="seite">
+  <div class="panel sucher">
+    <div class="vergleich" id="suchbild">
+      <img class="v-alt" src="bilder/villa-ohne.webp" alt="Verwunschene Villa im Sumpf" width="1600" height="1200" loading="lazy">
+      <img class="v-neu" src="bilder/villa-mit.webp" alt="" width="1600" height="1200" loading="lazy">
+    </div>
+  </div>
+  <div class="text">
+    <h2>Schluss mit Pixelsuchen</h2>
+    <p>Halte <kbd>F12</kbd> gedrückt, und das Spiel hebt hervor, worauf es reagiert. Tippst du die Taste nur an, bleibt die Anzeige stehen.</p>
+    <p>Hier vor der Villa liegen zum Beispiel zwei Dinge auf dem Weg. Hättest du sie gesehen?</p>
+  </div>
+</section>
+
+<section class="heft">
+  <h2>Was neu ist</h2>
+  <dl>
+    <div><dt>Glattes Bild</dt><dd>Drei Bildarten zur Wahl: jedes Pixel wie damals, leicht geglättet oder mit runden Kanten wie oben. Auf Wunsch mit den Zeilen eines Röhrenmonitors.</dd></div>
+    <div><dt>Untertitel</dt><dd>Zur Sprachausgabe kannst du jetzt mitlesen. Die Texte stammen aus dem Spiel selbst.</dd></div>
+    <div><dt>Klang von 1996</dt><dd>Sprache, Geräusche und Musik klingen wie mit der Soundkarte von damals. Die CD-Musik kommt direkt aus deinem Abbild.</dd></div>
+    <div><dt>Schnell speichern</dt><dd><kbd>F5</kbd> speichert, <kbd>F9</kbd> lädt. Die 100 Plätze des Originals gibt es weiterhin.</dd></div>
+    <div><dt>Archiv</dt><dd>Gestrichene Filme, ein unveröffentlichter Trailer, Musik und Sprache: alles, was auf deiner CD versteckt liegt.</dd></div>
+    <div class="offen"><dt>Noch offen</dt><dd>Intro und Anfang des ersten Tages sind durchgespielt. Alle 109 Räume starten im Test ohne Absturz, ganz durchgespielt ist es aber noch nicht.</dd></div>
+  </dl>
+</section>
+
+<section class="streifen" aria-label="Weitere Bilder">
+  <img src="bilder/hotel.webp" width="1400" height="788" loading="lazy" alt="Hotelhalle mit Empfang, Säulen und Aufzug">
+  <img src="bilder/labor.webp" width="1400" height="1050" loading="lazy" alt="Labor mit einem kleinen Professor">
+  <img src="bilder/lichtung.webp" width="1400" height="903" loading="lazy" alt="Hütte auf einer Lichtung am See">
+</section>
+
+<section class="start" id="laden">
+  <div>
+    <h2>CD raussuchen und los</h2>
+    <ol>
+      <li>Lade das Paket für dein System und entpacke es.</li>
+      <li>Starte <b>bazookasue</b> und wähle dein CD-Abbild oder den Ordner mit dem Inhalt der CD.</li>
+      <li>Klick auf „Spielen“. Beim ersten Mal wird alles eingerichtet, das braucht rund 470 MB Platz.</li>
+    </ol>
+    <a class="knopf" href="https://github.com/Taktloss/BazookaSueRemastered/releases/latest">Für Windows oder Linux laden</a>
+    <p>Anleitung und Quelltext liegen auf <a href="https://github.com/Taktloss/BazookaSueRemastered">GitHub</a>.</p>
+  </div>
+  <div class="kasten">
+    <h3>Gut zu wissen</h3>
+    <ul>
+      <li>Vom Spiel ist nichts enthalten. Du brauchst deine eigene Original-CD.</li>
+      <li>Die Windows-Fassung ist bisher nur unter Wine getestet, nicht auf echtem Windows.</li>
+      <li>Unter Linux reicht Ubuntu 18.04 oder Debian 10.</li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer>
+  <p><a href="../">Alle Spiele</a></p>
+  <p>Ein Fanprojekt ohne Verbindung zu den Rechteinhabern. „Bazooka Sue“ erschien 1996 bei Starbyte. Die Bilder sind eigene Aufnahmen aus dem laufenden Spiel, Original und neue Fassung jeweils im selben Moment.</p>
+  <p>Diese Seite speichert nichts und lädt nichts von fremden Servern. <a href="schrift/LIZENZ.md">Schriften</a>, <a href="../gemeinsam/anime-LIZENZ.md">anime.js</a></p>
+</footer>
+<script src="../gemeinsam/anime.js"></script>
+<script src="../gemeinsam/vergleich.js"></script>
+<script src="seite.js"></script>
+</body>
+</html>
