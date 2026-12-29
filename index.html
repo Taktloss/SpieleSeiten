@@ -9,37 +9,42 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2315181f'/%3E%3Cpath d='M4 6h11v20H4z' fill='%23748094'/%3E%3Cpath d='M17 6h11v20H17z' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="alternate" hreflang="en" href="https://taktloss.github.io/SpieleSeiten/">
 <link rel="alternate" hreflang="de" href="https://taktloss.github.io/SpieleSeiten/de.html">
-<link rel="stylesheet" href="start/stil.css?v=f09ef107">
+<link rel="stylesheet" href="start/stil.css?v=ca4f3e0d">
 </head>
 <body>
 <header>
+  <a class="sprache" href="de.html" hreflang="de" lang="de">Deutsch</a>
   <h1>Old games, rebuilt</h1>
   <p>Eight classics that now run directly on your PC.</p>
-  <a class="sprache" href="de.html" hreflang="de" lang="de">Deutsch</a>
 </header>
 <main>
-<section class="wii"><h2><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="17" y="3" width="14" height="42" rx="4"/><path d="M24 8v8M20 12h8"/><circle cx="24" cy="23" r="2.6"/><path d="M21 31h.01M27 31h.01M21 37h.01M27 37h.01"/></svg>Wii</h2>
-<div>
-  <a class="spiel zack an" href="zack-und-wiki/"><img src="start/zack.webp" alt="" width="1000" height="1120"><b><img src="start/logo/zack.webp" alt="Zack &amp; Wiki"></b><small>Puzzle adventure</small></a>
-  <a class="spiel mad" href="madworld/"><img src="start/mad.webp" alt="" width="1000" height="1120"><b><img src="start/logo/mad.webp" alt="MadWorld"></b><small>Action game, adults only</small></a>
-</div></section>
-<section class="ps"><h2><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20"/><circle cx="24" cy="24" r="6"/><path d="M24 11a13 13 0 0 1 13 13M24 37a13 13 0 0 1-13-13"/></svg>PlayStation</h2>
-<div>
-  <a class="spiel itf" href="itf-collection/"><img src="start/itf.webp" alt="" width="1000" height="1120"><b><img src="start/logo/itf.webp" alt="ITF Collection"></b><small>Sports games</small></a>
-  <a class="spiel micro" href="micro-maniacs/"><img src="start/micro.webp" alt="" width="1000" height="1120"><b><img src="start/logo/micro.webp" alt="Micro Maniacs"></b><small>Racing game</small></a>
-</div></section>
-<section class="pc"><h2><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="5" width="38" height="29" rx="3"/><rect x="11" y="11" width="26" height="17"/><path d="M18 34v6M30 34v6M12 42h24"/></svg>PC</h2>
-<div>
-  <a class="spiel rent" href="rent-a-hero/"><img src="start/rent.webp" alt="" width="1000" height="1120"><b><img src="start/logo/rent.webp" alt="Rent-A-Hero"></b><small>Adventure from 1998, in German</small></a>
-  <a class="spiel sue" href="bazooka-sue/" hreflang="de"><img src="start/sue.webp" alt="" width="1000" height="1120"><b><img src="start/logo/sue.webp" alt="Bazooka Sue"></b><small>Adventure from 1996, in German</small></a>
-  <a class="spiel bifi" href="bifi-2/" hreflang="de"><img src="start/bifi.webp" alt="" width="1000" height="1120"><b><img src="start/logo/bifi.webp" alt="Bi-Fi 2"></b><small>Adventure from 1994, in German</small></a>
-  <a class="spiel hoehle" href="hoehlenwelt-saga/" hreflang="de"><img src="start/hoehle.webp" alt="" width="1000" height="1120"><b><img src="start/logo/hoehle.webp" alt="Die Höhlenwelt-Saga"></b><small>Adventure from 1994, in German</small></a>
-</div></section>
+<section class="wii" id="wii" aria-labelledby="wii-name">
+  <div class="kopf"><h2 id="wii-name"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="17" y="3" width="14" height="42" rx="4"/><path d="M24 8v8M20 12h8"/><circle cx="24" cy="23" r="2.6"/><path d="M21 31h.01M27 31h.01M21 37h.01M27 37h.01"/></svg>Wii</h2></div>
+  <div class="reihe">
+    <a class="spiel zack" href="zack-und-wiki/"><span class="box"><span class="deckel"><img class="logo" src="start/logo/zack.webp" alt="Zack &amp; Wiki" width="757" height="400"></span><img class="bild" src="start/zack.webp" alt="" width="500" height="560"></span><small>Puzzle adventure</small></a>
+    <a class="spiel mad" href="madworld/"><span class="box"><span class="deckel"><img class="logo" src="start/logo/mad.webp" alt="MadWorld" width="547" height="97"></span><img class="bild" src="start/mad.webp" alt="" width="500" height="560"></span><small>Action game, adults only</small></a>
+  </div>
+</section>
+<section class="ps" id="ps" aria-labelledby="ps-name">
+  <div class="kopf"><h2 id="ps-name"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20"/><circle cx="24" cy="24" r="6"/><path d="M24 11a13 13 0 0 1 13 13M24 37a13 13 0 0 1-13-13"/></svg>PlayStation</h2></div>
+  <div class="reihe">
+    <a class="spiel itf" href="itf-collection/"><span class="box"><span class="deckel"><img class="logo" src="start/logo/itf.webp" alt="ITF Collection" width="800" height="222"></span><img class="bild" src="start/itf.webp" alt="" width="500" height="560" loading="lazy"></span><small>Sports games</small></a>
+    <a class="spiel micro" href="micro-maniacs/"><span class="box"><span class="deckel"><img class="logo" src="start/logo/micro.webp" alt="Micro Maniacs" width="800" height="347"></span><img class="bild" src="start/micro.webp" alt="" width="500" height="560" loading="lazy"></span><small>Racing game</small></a>
+  </div>
+</section>
+<section class="pc" id="pc" aria-labelledby="pc-name">
+  <div class="kopf"><h2 id="pc-name"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="5" width="38" height="29" rx="3"/><rect x="11" y="11" width="26" height="17"/><path d="M18 34v6M30 34v6M12 42h24"/></svg>PC</h2></div>
+  <div class="reihe">
+    <a class="spiel rent" href="rent-a-hero/"><span class="box"><span class="deckel"><img class="logo" src="start/logo/rent.webp" alt="Rent-A-Hero" width="633" height="400"></span><img class="bild" src="start/rent.webp" alt="" width="500" height="560" loading="lazy"></span><small>Adventure from 1998, in German</small></a>
+    <a class="spiel sue" href="bazooka-sue/" hreflang="de"><span class="box"><span class="deckel"><img class="logo" src="start/logo/sue.webp" alt="Bazooka Sue" width="517" height="400"></span><img class="bild" src="start/sue.webp" alt="" width="500" height="560" loading="lazy"></span><small>Adventure from 1996, in German</small></a>
+    <a class="spiel bifi" href="bifi-2/" hreflang="de"><span class="box"><span class="deckel"><img class="logo" src="start/logo/bifi.webp" alt="Bi-Fi 2" width="800" height="266"></span><img class="bild" src="start/bifi.webp" alt="" width="500" height="560" loading="lazy"></span><small>Adventure from 1994, in German</small></a>
+    <a class="spiel hoehle" href="hoehlenwelt-saga/" hreflang="de"><span class="box"><span class="deckel"><img class="logo" src="start/logo/hoehle.webp" alt="Die Höhlenwelt-Saga" width="556" height="239"></span><img class="bild" src="start/hoehle.webp" alt="" width="500" height="560" loading="lazy"></span><small>Adventure from 1994, in German</small></a>
+  </div>
+</section>
 </main>
 <footer>
   <p>Fan projects with no connection to the rights holders, who also own the logos. You always need your own original.</p>
   <p>This page stores nothing and loads nothing from other servers. <a href="start/LIZENZ.txt">Fonts</a></p>
 </footer>
-<script src="start/start.js?v=63e597f5"></script>
 </body>
 </html>

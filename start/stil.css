@@ -1,43 +1,59 @@
+/* Regal: Jedes Spiel steht als Schachtel auf dem Brett seiner Gruppe. */
 @font-face{font-family:"Red Hat Display";src:url(redhatdisplay.woff2) format("woff2");font-weight:300 900;font-display:swap}
 @font-face{font-family:"Red Hat Text";src:url(../hoehlenwelt-saga/schrift/redhattext-Regular.woff2) format("woff2");font-display:swap}
-*{box-sizing:border-box}
 /* Farben: Catppuccin Mocha */
-:root{--rand:clamp(18px,4.4vw,72px);--grund:#1e1e2e;--flaeche:#313244;--text:#cdd6f4;--leise:#a6adc8}
-body{margin:0;min-height:100svh;display:flex;flex-direction:column;position:relative;background:var(--grund);color:var(--text);font:400 1.08rem/1.5 "Red Hat Text",sans-serif}
-h1,h2,p{margin:0}
-/* Links steht alles Lesbare, rechts nur das Bild zum gewählten Spiel */
-header,main,footer{width:50%}header,footer{padding-inline:var(--rand)}
-header{display:grid;grid-template-columns:1fr auto;column-gap:20px;align-items:baseline;padding-top:min(3.2svh,30px)}
-h1{font:800 1.7rem/1.15 "Red Hat Display",sans-serif;letter-spacing:-.02em}
-header p{grid-column:1/-1;grid-row:2;margin-top:.3em;color:var(--leise)}
-a{color:inherit;text-underline-offset:.18em}
-/* Jede Gruppe ist ein eigenes farbiges Feld, so hoch wie die Zahl ihrer Spiele */
-main{flex:1;display:flex;flex-direction:column;gap:8px;padding:min(2.4svh,24px) 0 min(1.8svh,18px)}
-section{flex:2 1 0;display:grid;grid-template-columns:calc(var(--rand) + clamp(104px,10.5vw,190px)) minmax(0,1fr);background:var(--feld)}
-.wii{--feld:#1f3a4d;--ton:#89dceb}.ps{--feld:#3a2f5c;--ton:#b4befe}.pc{--feld:#1f4440;--ton:#a6e3a1;flex-grow:4}
-h2{display:flex;flex-direction:column;justify-content:center;gap:.45em;padding-left:var(--rand);font:800 clamp(1.1rem,1.5vw,1.75rem)/1.1 "Red Hat Display",sans-serif;letter-spacing:-.02em;color:var(--ton)}
-h2 svg{width:clamp(40px,4.4vw,76px);fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;margin-left:-.1em}
-section>div{display:flex;flex-direction:column;min-width:0}
-/* Links das Logo aus dem Spiel, daneben worum es geht */
-.spiel{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);align-items:center;gap:clamp(12px,1.6vw,28px);padding:min(.9svh,10px) 14px min(.9svh,10px) clamp(12px,1.6vw,28px);border-right:8px solid transparent;text-decoration:none}
-.spiel.an{background:var(--grund);border-color:var(--farbe)}
-.spiel b{position:relative;align-self:stretch;min-height:46px}
-.spiel b img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:left center}
-.spiel small{font-size:clamp(.92rem,1.05vw,1.15rem);line-height:1.3;color:var(--text)}
-.spiel>img{position:absolute;top:0;right:0;width:50%;height:100%;object-fit:cover;opacity:0;pointer-events:none;transition:opacity .35s}
-.spiel.an>img{opacity:1;pointer-events:auto}
-.spiel:focus-visible{outline:4px solid var(--farbe);outline-offset:-4px}
-.zack{--farbe:#fab387}.mad{--farbe:#f38ba8}.itf{--farbe:#f9e2af}.micro{--farbe:#89b4fa}.rent{--farbe:#cba6f7}.sue{--farbe:#f5c2e7}.bifi{--farbe:#a6e3a1}.hoehle{--farbe:#94e2d5}
-footer{padding-bottom:min(2.2svh,24px);color:var(--leise);font-size:.84rem;line-height:1.35}
-@media(max-width:820px){
- header,main,footer{width:auto}
- header{padding-top:24px}
- main{gap:14px;padding-block:22px 26px}
- section{display:block;padding:18px var(--rand) 16px}
- h2{flex-direction:row;align-items:center;justify-content:start;gap:12px;padding:0;margin-bottom:8px;font-size:1.6rem}h2 svg{width:40px}
- .spiel,.spiel.an{grid-template-columns:104px minmax(0,1fr);grid-template-rows:66px auto;gap:4px 18px;align-content:center;padding:8px 0;border:0;background:none}
- .spiel>img{position:static;grid-row:1/3;width:104px;height:104px;border-radius:8px;opacity:1}
- .spiel small{align-self:start}
- footer{padding-bottom:24px}
+:root{--grund:#1e1e2e;--tief:#181825;--text:#cdd6f4;--leise:#a6adc8;--rand:clamp(24px,6vw,120px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--grund);color:var(--text);font:400 1.05rem/1.55 "Red Hat Text",sans-serif}
+h1,h2,p{margin:0;text-wrap:balance}
+h1,h2{font-family:"Red Hat Display",sans-serif;letter-spacing:-.03em}
+a{color:inherit;text-underline-offset:.2em}
+img{display:block}
+svg{fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.sprache{position:absolute;top:28px;right:var(--rand);padding:6px 0}
+footer{color:var(--leise);font-size:.95rem}
+footer p+p{margin-top:.6em}
+:focus-visible{outline:3px solid var(--text);outline-offset:6px;border-radius:4px}
+/* Logobreiten so gewählt, dass alle etwa gleich schwer wirken */
+.zack{--b:250}.mad{--b:320}.itf{--b:300}.micro{--b:245}.rent{--b:185}.sue{--b:165}.bifi{--b:280}.hoehle{--b:270}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+header{padding:clamp(84px,11vh,120px) var(--rand) clamp(60px,8vh,88px);text-align:center}
+h1{font-weight:800;font-size:clamp(2.1rem,3.8vw,3.6rem);line-height:1.02}
+header p{margin-top:1.1em;color:var(--leise);font-size:1.1rem}
+/* Jede Gruppe hat ihre eigene Wand */
+section{padding:clamp(56px,7vh,76px) var(--rand) clamp(72px,9vh,96px);background:var(--wand)}
+.wii{--wand:#1f3a4d;--ton:#89dceb;--brett:#2f5870;--kante:#457b97}
+.ps{--wand:#372d58;--ton:#b4befe;--brett:#54478a;--kante:#7566b8}
+.pc{--wand:#1f4440;--ton:#a6e3a1;--brett:#31655d;--kante:#4a8d80}
+h2{display:flex;align-items:center;justify-content:center;gap:.45em;margin-bottom:clamp(36px,5vh,52px);font-weight:800;font-size:clamp(1.6rem,2.1vw,2rem);line-height:1;color:var(--ton)}
+h2 svg{width:1.35em}.wii h2 svg{margin-inline:-.32em}
+/* Das Brett setzt sich aus den Schildern der Spiele zusammen, so passt es zu jeder Spaltenzahl */
+.reihe{display:grid;grid-template-columns:repeat(2,minmax(0,290px));justify-content:center;align-items:end;filter:drop-shadow(0 16px 14px #0005)}
+.pc .reihe{grid-template-columns:repeat(4,minmax(0,250px))}
+.spiel{display:flex;flex-direction:column;align-items:center;text-decoration:none}
+.spiel small{width:100%;padding:11px 8px 12px;border-top:4px solid var(--kante);background:var(--brett);font-size:.95rem;line-height:1.3;text-align:center}
+.spiel:hover small{text-decoration:underline}
+.box{position:relative;display:flex;flex-direction:column;width:var(--w);height:var(--h);background:var(--f);transform-origin:50% 100%;transition:transform .22s ease-out}
+.spiel:hover .box,.spiel:focus-visible .box{transform:scale(1.045)}
+.spiel:focus-visible{outline-offset:12px}
+.deckel{flex:0 0 40%;display:grid;place-items:center;padding:0 7%}
+.logo{width:min(100%,calc(var(--b)*var(--k,.62)*1px));height:auto}
+.bild{flex:1;min-height:0;width:100%;object-fit:cover;object-position:var(--p,50% 50%)}
+/* Hülle mit weißem Rand, CD-Hülle mit Scharnier, Pappschachtel mit Seite */
+.wii .box{--w:min(200px,82%);--h:280px;border:5px solid #e6e9f5;border-radius:7px 10px 10px 7px;overflow:hidden}
+.ps .box{--w:min(236px,88%);--h:214px;border:2px solid #6c7086;border-left:16px solid #11111b;border-radius:4px;overflow:hidden}
+.pc .box{--w:min(176px,78%);--h:232px}
+.pc .box::after{content:"";position:absolute;left:100%;top:0;bottom:0;width:14px;background:linear-gradient(#0006,#0006),var(--f);clip-path:polygon(0 0,100% 3%,100% 98.5%,0 100%)}
+.pc{--k:.55}
+.zack{--f:#14532f;--p:45% 60%}.mad{--f:#11111b;--p:50% 60%;--b:290}.itf{--f:#1e2f6e;--p:50% 62%}.micro{--f:#89b4fa;--p:60% 0}
+.rent{--f:#f9e2af;--p:50% 25%}.sue{--f:#26325c;--p:50% 85%}.bifi{--f:#89dceb;--p:50% 0}.hoehle{--f:#11111b;--p:50% 70%}
+footer{padding:52px var(--rand) 60px;text-align:center}
+footer p{max-width:62ch;margin-inline:auto}
+@media(max-width:860px){.pc .reihe{grid-template-columns:repeat(2,minmax(0,290px));row-gap:48px}}
+@media(max-width:620px){
+ .wii .box{--h:min(280px,58vw)}.ps .box{--h:min(214px,42vw);border-left-width:10px}.pc .box{--h:min(232px,54vw)}
+ /* englische Zeilen brechen um, das Brett bleibt trotzdem gleich hoch */
+ :lang(en) .spiel small{min-height:4.6em;display:grid;place-items:center}
 }
-@media(prefers-reduced-motion:reduce){.spiel *{transition:none}}
