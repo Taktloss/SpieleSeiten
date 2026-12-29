@@ -7,10 +7,13 @@
   const p = l => l.map(q => q.join()).join(' ');
   const rahmen = `<svg viewBox="0 0 200 240" preserveAspectRatio="none" aria-hidden="true">${
     a.map((_, n) => { const m = (n + 1) % 6; return `<polygon points="${p([a[n], a[m], i[m], i[n]])}" fill="${ton[n]}"/>`; }).join('')
-  }<polygon class="umriss" points="${p(i)}"/></svg>`;
+  }<g class="kern"><polygon points="${p([i[0], i[1], i[2], i[3]])}" fill="#46c4b9"/><polygon points="${p([i[3], i[4], i[5], i[0]])}" fill="#b5fff6"/><polygon points="${p([i[0], i[1], [100, 120], i[5]])}" fill="#e6fffc"/></g><polygon class="umriss" points="${p(i)}"/></svg>`;
 
   const el = document.getElementById('vergleich');
   const v = new Vergleich(el, { zoom: 3, rahmen });
+  const lupenknopf = document.querySelector('.lupenknopf');
+  lupenknopf.addEventListener('click', () => v.schalteLupe());
+  el.addEventListener('lupe', e => { lupenknopf.setAttribute('aria-pressed', e.detail); if (e.detail) leuchte(); });
   const knoepfe = [...document.querySelectorAll('.szenen button')];
   const schein = document.querySelector('.schein');
   const glut = { g: .35 };

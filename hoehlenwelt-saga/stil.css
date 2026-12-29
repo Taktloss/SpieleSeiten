@@ -34,6 +34,12 @@ kbd{font:600 .85em/1 "Red Hat Text",sans-serif;padding:.22em .5em;border-radius:
 .vergleich{--lupe-breite:clamp(138px,21vw,232px);--lupe-hoehe:clamp(166px,25.2vw,278px);
   --lupe-form:polygon(50% 0,100% 24.2%,100% 75.8%,50% 100%,0 75.8%,0 24.2%);--kante:var(--kristall);
   box-shadow:0 0 0 1px #0007,0 24px 70px #0009}
+.vergleich:not(.mit-lupe){--lupe-breite:46px;--lupe-hoehe:56px}
+.v-lupe{transition:width .28s,height .28s}
+.v-glas{transition:opacity .2s}.v-lupe .kern{opacity:0;transition:opacity .2s}
+.vergleich:not(.mit-lupe) .v-glas{opacity:0}.vergleich:not(.mit-lupe) .kern{opacity:1}
+.vergleich:not(.mit-lupe) .umriss{stroke-width:5}
+.vergleich:not(.mit-lupe) .v-lupe:focus-visible .umriss{stroke-width:14}
 .v-kante{box-shadow:0 0 14px 2px #5ee9dccc}
 .v-lupe{z-index:2;filter:drop-shadow(0 0 calc(10px + 16px*var(--glut,.35)) rgb(94 233 220/calc(.45 + .5*var(--glut,.35)))) drop-shadow(0 10px 16px #000a)}
 .v-glas{inset:2px}
@@ -47,7 +53,11 @@ kbd{font:600 .85em/1 "Red Hat Text",sans-serif;padding:.22em .5em;border-radius:
 .szenen button:hover img,.szenen [aria-pressed=true] img{filter:none}
 .szenen [aria-pressed=true] img{outline:3px solid var(--kristall)}
 .hinweis,.szenen{position:relative;z-index:1}
-.hinweis{margin-top:.9rem;font-size:.98rem}
+.hinweis{display:flex;gap:1rem 2rem;justify-content:space-between;align-items:center;margin-top:.9rem;font-size:.98rem}
+.lupenknopf{flex:none;display:flex;gap:.55em;align-items:center;min-height:44px;padding:.4em 1em;border:2px solid var(--kristall);background:#081619b0;color:inherit;font:600 1rem/1 "Red Hat Text",sans-serif;cursor:pointer}
+.lupenknopf svg{width:1.15em;height:1.35em;fill:none;stroke:var(--kristall);stroke-width:2.5}
+.lupenknopf:hover{background:#17383b}
+.lupenknopf[aria-pressed=true]{background:var(--kristall);color:var(--tief)}.lupenknopf[aria-pressed=true] svg{stroke:var(--tief)}
 
 /* Gesteinsschichten in den Farben der drei Gegenden des Spiels */
 .schicht{position:relative;padding:clamp(3.5rem,8vw,6.5rem) var(--rand)}

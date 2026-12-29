@@ -17,7 +17,7 @@
       this.gAlt = el.querySelector('.g-alt'); this.gNeu = el.querySelector('.g-neu');
       this.links = el.querySelector('.links'); this.rechts = el.querySelector('.rechts');
       this.lupenbilder();
-      new ResizeObserver(() => this.messen()).observe(el);
+      const ro = new ResizeObserver(() => this.messen()); ro.observe(el); ro.observe(this.lupe);
       this.messen(); this.eingabe();
     }
     lupenbilder() {
@@ -44,6 +44,11 @@
       this.lupe.setAttribute('aria-valuetext', `${proz} % Original, ${100 - proz} % verbessert`);
       this.links.style.opacity = this.x < .16 ? 0 : 1; this.rechts.style.opacity = this.x > .84 ? 0 : 1;
     }
+    // Ohne Lupe ist der Griff klein und verdeckt fast nichts
+    schalteLupe(an = !this.el.classList.contains('mit-lupe')) {
+      this.el.classList.toggle('mit-lupe', an);
+      this.el.dispatchEvent(new CustomEvent('lupe', { detail: an }));
+    }
     halt() { this.lauf?.pause(); this.lauf = null; }
     gleite(x, y, dauer = 450, ease = 'out(3)') {
       this.halt();
@@ -58,7 +63,7 @@
         if (e.button) return;
         const [x, y] = ort(e), amGriff = this.lupe.contains(e.target);
         this.halt();
-        griff = { dx: amGriff ? this.x - x : 0, dy: amGriff ? this.y - y : 0, cx: e.clientX, cy: e.clientY };
+        griff = { dx: amGriff ? this.x - x : 0, dy: amGriff ? this.y - y : 0, cx: e.clientX, cy: e.clientY, tippen: amGriff };
         this.el.setPointerCapture(e.pointerId);
         if (!amGriff) this.gleite(x, y, 260);
         this.lupe.focus({ preventScroll: true });
@@ -66,11 +71,14 @@
       });
       this.el.addEventListener('pointermove', e => {
         if (!griff || (e.clientX === griff.cx && e.clientY === griff.cy)) return;
-        griff.cx = e.clientX; griff.cy = e.clientY;
+        if (griff.tippen && Math.hypot(e.clientX - griff.cx, e.clientY - griff.cy) < 5) return;
+        griff.tippen = false; griff.cx = e.clientX; griff.cy = e.clientY;
         this.halt(); const [x, y] = ort(e); this.setze(x + griff.dx, y + griff.dy);
       });
-      for (const t of ['pointerup', 'pointercancel']) this.el.addEventListener(t, () => { griff = null; });
+      this.el.addEventListener('pointerup', () => { if (griff?.tippen) this.schalteLupe(); griff = null; });
+      this.el.addEventListener('pointercancel', () => { griff = null; });
       this.lupe.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); return this.schalteLupe(); }
         const s = e.shiftKey ? .1 : .02;
         const z = { ArrowLeft: [-s, 0], ArrowRight: [s, 0], ArrowUp: [0, -s], ArrowDown: [0, s], Home: [-1, 0], End: [1, 0] }[e.key];
         if (!z) return;
