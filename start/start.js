@@ -7,7 +7,7 @@
     s.addEventListener('pointerleave', () => { s.style.setProperty('--x', .5); });
   }
   if (ruhig) return;
-  // Einmal läuft die Trennlinie wie eine Welle durch alle fünf Bilder
+  // Einmal läuft die Trennlinie wie eine Welle durch alle Bilder
   const anfang = performance.now();
   const welle = t => {
     let laeuft = false;

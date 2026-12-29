@@ -1,11 +1,11 @@
 # Alte Spiele, neu gebaut
 
-Fünf alte Spiele, die jetzt direkt auf dem PC laufen, jedes mit eigener Seite und Vorher-Nachher-Vergleich.
+Sechs alte Spiele, die jetzt direkt auf dem PC laufen, jedes mit eigener Seite und Vorher-Nachher-Vergleich.
 
 **Ansehen: https://taktloss.github.io/SpieleSeiten/**
 
 - `index.html`, `start/`: Startseite
-- `hoehlenwelt-saga/`, `bazooka-sue/`, `micro-maniacs/`, `zack-und-wiki/`, `madworld/`: je Spiel eine Seite
+- `hoehlenwelt-saga/`, `bazooka-sue/`, `micro-maniacs/`, `itf-collection/`, `zack-und-wiki/`, `madworld/`: je Spiel eine Seite
 - `gemeinsam/`: Vergleichsregler (`vergleich.js`, `vergleich.css`) und anime.js
 
 Reines HTML, CSS und JavaScript, ohne Bauschritt. Auf dem eigenen Rechner ansehen: `python3 -m http.server 4870 --bind 127.0.0.1`, dann http://localhost:4870/

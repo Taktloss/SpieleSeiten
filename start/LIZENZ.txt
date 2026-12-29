@@ -1,4 +1,4 @@
 Alle Schriften sind auf lateinische Zeichen gekürzt.
 
 - Red Hat Display und Red Hat Text: SIL Open Font License 1.1, https://github.com/RedHatOfficial/RedHatFont
-- Die Namen der Spiele nutzen die Schriften der jeweiligen Seiten: Höhlenwelt-Saga (../hoehlenwelt-saga/schrift/LIZENZ.txt), Bazooka Sue (../bazooka-sue/schrift/LIZENZ.txt), Micro Maniacs (../micro-maniacs/schrift/LIZENZ.txt), Zack & Wiki (../zack-und-wiki/schrift/LIZENZ.txt), MadWorld (../madworld/schrift/LIZENZ.txt)
+- Die Namen der Spiele nutzen die Schriften der jeweiligen Seiten: Höhlenwelt-Saga (../hoehlenwelt-saga/schrift/LIZENZ.txt), Bazooka Sue (../bazooka-sue/schrift/LIZENZ.txt), Micro Maniacs (../micro-maniacs/schrift/LIZENZ.txt), ITF Collection (../itf-collection/schrift/LIZENZ.txt), Zack & Wiki (../zack-und-wiki/schrift/LIZENZ.txt), MadWorld (../madworld/schrift/LIZENZ.txt)
