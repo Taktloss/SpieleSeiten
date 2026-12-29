@@ -55,6 +55,12 @@ h1{font-size:clamp(3.2rem,6.4vw,6.2rem);line-height:.86;color:#fff;text-shadow:0
 .editor ul{list-style:none;padding:0;margin:34px 0 28px;display:grid;grid-template-columns:repeat(4,1fr);gap:24px 34px;font-weight:500}
 .editor li b{display:block;font-size:1.3rem;line-height:1.2;margin-bottom:.25em}
 
+.anleitung{background:#fff;color:var(--navy);border-radius:22px;padding:clamp(24px,3vw,44px);margin:0 0 30px}
+.anleitung h3{margin:0;font-size:clamp(1.6rem,2.6vw,2.3rem);line-height:1.1}
+.anleitung ol{list-style:none;padding:0;margin:26px 0 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:26px 34px;counter-reset:s}
+.anleitung li{counter-increment:s;position:relative;padding-left:54px;font-weight:450}
+.anleitung li::before{content:counter(s);position:absolute;top:0;left:0;width:40px;height:40px;border-radius:50%;background:var(--orange);color:#fff;font-weight:700;font-size:1.45rem;line-height:40px;text-align:center}
+.anleitung code{font:600 .88em ui-monospace,monospace;background:#e4f4fd;border-radius:7px;padding:.12em .4em;overflow-wrap:anywhere}
 .start{padding:84px var(--rand) 90px}
 .start ol{list-style:none;padding:0;margin:36px 0 34px;display:grid;grid-template-columns:repeat(3,1fr);gap:26px;counter-reset:s}
 .start li{counter-increment:s;padding-top:84px;position:relative}

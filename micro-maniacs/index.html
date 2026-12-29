@@ -10,7 +10,7 @@
 <link rel="alternate" hreflang="en" href="https://taktloss.github.io/SpieleSeiten/micro-maniacs/">
 <link rel="alternate" hreflang="de" href="https://taktloss.github.io/SpieleSeiten/micro-maniacs/de.html">
 <link rel="stylesheet" href="../gemeinsam/vergleich.css?v=427428f9">
-<link rel="stylesheet" href="stil.css?v=ae739759">
+<link rel="stylesheet" href="stil.css?v=5c69c072">
 </head>
 <body>
 <nav class="leiste"><a href="../">All games</a><a href="de.html" hreflang="de" lang="de">Deutsch</a></nav>
@@ -68,6 +68,17 @@
     <li><b>Works with Blender.</b> For free-form parts, open the same track in the 3D program Blender, then carry on in the editor.</li>
     <li><b>Five languages.</b> English, German, French, Spanish and Italian. The pictures here show the German version.</li>
   </ul>
+  <div class="anleitung" id="guide">
+    <h3>How to build your first track</h3>
+    <ol>
+      <li><b>Start it.</b> Type <code>python3 -m tools.mmtrack edit</code> in the project folder. The first time, choose your disc, the folder of the game and a folder for your tracks.</li>
+      <li><b>Open an example.</b> “Open” shows finished tracks. You get a copy. Tortenschlacht (the cake) is the easiest.</li>
+      <li><b>Change it.</b> Drag points to move the road, double-click the road to add one. Obstacles and decor go where you click. <kbd>Ctrl</kbd> <kbd>Z</kbd> takes anything back.</li>
+      <li><b>Drive.</b> The editor builds the track and starts the game right in the race.</li>
+      <li><b>Keep it.</b> Press “Install in the game” and turn the track on in the main menu. In time trial and versus you reach it with <kbd>L1</kbd> or <kbd>R1</kbd>.</li>
+    </ol>
+    <p>At the top right you choose how much the editor shows: “Simple” to begin with, “Normal” for the height profile and exact sizes, “Expert” for everything. <a href="https://github.com/Taktloss/MicroManRecomp/blob/master/docs/track-editor-quick-start.md">Quick start with every step</a></p>
+  </div>
   <p>The editor is not in the download package yet. It comes with the source code on GitHub and needs Python 3 and the finished game build. It has not been tried on Windows. <a href="https://github.com/Taktloss/MicroManRecomp/blob/master/docs/strecken-editor.md">Read the track editor guide</a> (in German)</p>
 </section>
 
