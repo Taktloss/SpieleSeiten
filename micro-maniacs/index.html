@@ -10,7 +10,7 @@
 <link rel="alternate" hreflang="en" href="https://taktloss.github.io/SpieleSeiten/micro-maniacs/">
 <link rel="alternate" hreflang="de" href="https://taktloss.github.io/SpieleSeiten/micro-maniacs/de.html">
 <link rel="stylesheet" href="../gemeinsam/vergleich.css?v=427428f9">
-<link rel="stylesheet" href="stil.css?v=b4d2ea9b">
+<link rel="stylesheet" href="stil.css?v=ae739759">
 </head>
 <body>
 <nav class="leiste"><a href="../">All games</a><a href="de.html" hreflang="de" lang="de">Deutsch</a></nav>
@@ -49,13 +49,26 @@
   </dl>
 </section>
 
-<section class="editor">
-  <div>
+<section class="editor" id="editor">
+  <div class="kopf">
     <h2>Build your own track</h2>
-    <p>The track editor runs in your browser. Draw a track, place obstacles, houses and trees, then race it in the game. Bridges work too, and the computer opponents steer around obstacles.</p>
-    <p><a href="https://github.com/Taktloss/MicroManRecomp/blob/master/docs/strecken-editor.md">Read the track editor guide</a> (in German)</p>
+    <p>The track editor runs in your browser. Draw a track, click “Drive” and you are in the race. You can also rebuild the 41 tracks of the game.</p>
   </div>
-  <img src="bilder/editor.webp" width="1440" height="800" loading="lazy" alt="Track editor showing a track from above and in 3D">
+  <div class="reiter" role="group" aria-label="Choose a picture of the editor">
+    <button type="button" aria-pressed="true" data-bild="3d" data-text="Track editor with an oval from above and the same track in 3D">Drawing</button>
+    <button type="button" aria-pressed="false" data-bild="hindernisse" data-text="Orange obstacle on the road, the racing line leads around it">Obstacles</button>
+    <button type="button" aria-pressed="false" data-bild="bruecke" data-text="Figure-eight track, one road crosses over the other in the middle">Bridges</button>
+    <button type="button" aria-pressed="false" data-bild="deko" data-text="Paved track on a meadow with houses, trees and arches">Houses and trees</button>
+    <button type="button" aria-pressed="false" data-bild="muster" data-text="Overview of the 38 patterns, including brick, lava, chocolate and keyboard">Patterns</button>
+  </div>
+  <img id="editorbild" src="bilder/editor-3d.webp" width="1440" height="760" loading="lazy" alt="Track editor with an oval from above and the same track in 3D">
+  <ul>
+    <li><b>Smart opponents.</b> The computer drivers steer around your obstacles by themselves.</li>
+    <li><b>Your own pictures.</b> Floors, walls and obstacles take one of 38 patterns or a picture of yours.</li>
+    <li><b>Works with Blender.</b> For free-form parts, open the same track in the 3D program Blender, then carry on in the editor.</li>
+    <li><b>Five languages.</b> English, German, French, Spanish and Italian. The pictures here show the German version.</li>
+  </ul>
+  <p>The editor is not in the download package yet. It comes with the source code on GitHub and needs Python 3 and the finished game build. It has not been tried on Windows. <a href="https://github.com/Taktloss/MicroManRecomp/blob/master/docs/strecken-editor.md">Read the track editor guide</a> (in German)</p>
 </section>
 
 <section class="start" id="laden">
@@ -75,6 +88,6 @@
 </footer>
 <script src="../gemeinsam/anime.js?v=e6d9837b"></script>
 <script src="../gemeinsam/vergleich.js?v=1a478a57"></script>
-<script src="seite.js?v=0d4b8879"></script>
+<script src="seite.js?v=1cd0c684"></script>
 </body>
 </html>

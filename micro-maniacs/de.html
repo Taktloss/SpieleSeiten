@@ -10,7 +10,7 @@
 <link rel="alternate" hreflang="en" href="https://taktloss.github.io/SpieleSeiten/micro-maniacs/">
 <link rel="alternate" hreflang="de" href="https://taktloss.github.io/SpieleSeiten/micro-maniacs/de.html">
 <link rel="stylesheet" href="../gemeinsam/vergleich.css?v=427428f9">
-<link rel="stylesheet" href="stil.css?v=b4d2ea9b">
+<link rel="stylesheet" href="stil.css?v=ae739759">
 </head>
 <body>
 <nav class="leiste"><a href="../de.html">Alle Spiele</a><a href="./" hreflang="en" lang="en">English</a></nav>
@@ -49,13 +49,26 @@
   </dl>
 </section>
 
-<section class="editor">
-  <div>
+<section class="editor" id="editor">
+  <div class="kopf">
     <h2>Bau deine eigene Strecke</h2>
-    <p>Der Strecken-Editor läuft im Browser. Du zeichnest eine Bahn, stellst Hindernisse, Häuser und Bäume auf und fährst sie danach im Spiel. Auch Brücken gehen, und die Computergegner weichen den Hindernissen aus.</p>
-    <p><a href="https://github.com/Taktloss/MicroManRecomp/blob/master/docs/strecken-editor.md">Zur Anleitung des Strecken-Editors</a></p>
+    <p>Der Strecken-Editor läuft im Browser. Du zeichnest eine Bahn, klickst auf „Fahren“ und sitzt sofort im Rennen. Auch die 41 Strecken des Spiels kannst du umbauen.</p>
   </div>
-  <img src="bilder/editor.webp" width="1440" height="800" loading="lazy" alt="Strecken-Editor mit einer Bahn von oben und in 3D">
+  <div class="reiter" role="group" aria-label="Bild vom Editor wählen">
+    <button type="button" aria-pressed="true" data-bild="3d" data-text="Strecken-Editor mit einem Oval von oben, daneben dieselbe Bahn in 3D">Zeichnen</button>
+    <button type="button" aria-pressed="false" data-bild="hindernisse" data-text="Oranges Hindernis auf der Straße, die Fahrlinie führt daran vorbei">Hindernisse</button>
+    <button type="button" aria-pressed="false" data-bild="bruecke" data-text="Bahn in Form einer Acht, in der Mitte führt eine Straße über die andere">Brücken</button>
+    <button type="button" aria-pressed="false" data-bild="deko" data-text="Gepflasterte Bahn auf einer Wiese mit Häusern, Bäumen und Bögen">Häuser und Bäume</button>
+    <button type="button" aria-pressed="false" data-bild="muster" data-text="Übersicht der 38 Muster, darunter Ziegel, Lava, Schokolade und Tastatur">Muster</button>
+  </div>
+  <img id="editorbild" src="bilder/editor-3d.webp" width="1440" height="760" loading="lazy" alt="Strecken-Editor mit einem Oval von oben, daneben dieselbe Bahn in 3D">
+  <ul>
+    <li><b>Kluge Gegner.</b> Die Computerfahrer weichen deinen Hindernissen von selbst aus.</li>
+    <li><b>Eigene Bilder.</b> Boden, Wände und Hindernisse bekommen eins von 38 Mustern oder dein eigenes Bild.</li>
+    <li><b>Auch mit Blender.</b> Für frei geformte Teile öffnest du dieselbe Strecke im 3D-Programm Blender und machst danach im Editor weiter.</li>
+    <li><b>Fünf Sprachen.</b> Deutsch, Englisch, Französisch, Spanisch und Italienisch.</li>
+  </ul>
+  <p>Der Editor steckt noch nicht im Download-Paket. Du bekommst ihn mit dem Quelltext auf GitHub und brauchst dazu Python 3 und das fertig gebaute Spiel. Unter Windows ist er noch nicht ausprobiert. <a href="https://github.com/Taktloss/MicroManRecomp/blob/master/docs/strecken-editor.md">Zur Anleitung des Strecken-Editors</a></p>
 </section>
 
 <section class="start" id="laden">
@@ -75,6 +88,6 @@
 </footer>
 <script src="../gemeinsam/anime.js?v=e6d9837b"></script>
 <script src="../gemeinsam/vergleich.js?v=1a478a57"></script>
-<script src="seite.js?v=0d4b8879"></script>
+<script src="seite.js?v=1cd0c684"></script>
 </body>
 </html>

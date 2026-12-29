@@ -27,3 +27,15 @@
   v.szenen(knoepfe, runde);
   v.auftritt(+knoepfe[0].dataset.x, +knoepfe[0].dataset.y).then(runde);
 })();
+
+// Bilder vom Strecken-Editor umschalten; der letzte Klick gewinnt
+(() => {
+  const bild = document.getElementById('editorbild'), knoepfe = [...document.querySelectorAll('.reiter button')];
+  let wunsch;
+  for (const k of knoepfe) k.addEventListener('click', async () => {
+    wunsch = k; knoepfe.forEach(b => b.setAttribute('aria-pressed', b === k));
+    const neu = new Image(); neu.src = `bilder/editor-${k.dataset.bild}.webp`;
+    try { await neu.decode(); } catch { return; }
+    if (wunsch === k) { bild.src = neu.src; bild.alt = k.dataset.text; }
+  });
+})();
