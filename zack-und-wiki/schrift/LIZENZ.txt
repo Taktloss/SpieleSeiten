@@ -1,0 +1,4 @@
+Alle Schriften sind auf lateinische Zeichen gekürzt und als WOFF2 gespeichert. Sie stehen unter der SIL Open Font License 1.1 (https://openfontlicense.org).
+
+- Pirata One (hier als gekürzte Fassung): Copyright 2012 Rodrigo Fuenzalida, Nicolas Massi (www.taip.com.ar)
+- Alegreya Sans: Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)

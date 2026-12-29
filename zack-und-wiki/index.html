@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zack &amp; Wiki auf dem PC: Wii gegen heute</title>
+<meta name="description" content="Das Rätselabenteuer Zack &amp; Wiki von der Wii läuft als echtes PC-Programm mit Maus, Tastatur und Gamepad. Mit Vergleich: Wii gegen PC.">
+<meta name="theme-color" content="#3b1f0d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23e8c98d'/%3E%3Cpath d='M7 7l18 18M25 7L7 25' stroke='%23c4251a' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../gemeinsam/vergleich.css">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<main>
+<section class="deck">
+  <header>
+    <h1>Zack &amp; Wiki</h1>
+    <p>Die Schatzsuche von der Wii, jetzt mit Maus und scharfem Bild auf dem PC. <a href="#laden">Zum Schatz</a></p>
+  </header>
+  <div class="rahmen">
+    <div class="vergleich" id="vergleich">
+      <img class="v-alt" src="bilder/dschungel-original.webp" alt="Zack und Wiki auf einer Lichtung im Dschungel" width="1920" height="1080">
+      <img class="v-neu" src="bilder/dschungel-verbessert.webp" alt="" width="1920" height="1080">
+    </div>
+  </div>
+  <div class="szenen" role="group" aria-label="Ort wählen">
+    <button type="button" aria-pressed="true" data-bild="dschungel" data-x=".49" data-y=".5" data-text="Zack und Wiki auf einer Lichtung im Dschungel"><img src="bilder/dschungel-klein.webp" alt="" width="480" height="270">Dschungel</button>
+    <button type="button" aria-pressed="false" data-bild="eis" data-x=".5" data-y=".5" data-text="Schatztruhe und Eisbäume im Schneetreiben"><img src="bilder/eis-klein.webp" alt="" width="480" height="270">Eisgarten</button>
+    <button type="button" aria-pressed="false" data-bild="lava" data-x=".52" data-y=".5" data-text="Zack und Wiki auf einem Felsvorsprung über der Lava"><img src="bilder/lava-klein.webp" alt="" width="480" height="270">Vulkan</button>
+    <button type="button" aria-pressed="false" data-bild="friedhof" data-x=".5" data-y=".5" data-text="Zack und Wiki nachts auf einem Friedhof bei Vollmond"><img src="bilder/friedhof-klein.webp" alt="" width="480" height="270">Friedhof</button>
+  </div>
+</section>
+
+<div class="karte">
+  <svg class="route" aria-hidden="true"><path/></svg>
+  <section class="halt">
+    <i class="marke"></i>
+    <div>
+      <h2>Zeigen statt fuchteln</h2>
+      <p>Auf der Wii hast du mit der Fernbedienung gezogen, gedreht und geschüttelt. Hier zeigst du mit der Maus und ziehst mit gedrückter Taste. Ein Gamepad geht auch, und jede Taste lässt sich ändern.</p>
+      <p>Die Hilfebilder im Spiel zeigen dann deine Tasten statt der Fernbedienung.</p>
+    </div>
+  </section>
+  <section class="halt rechts">
+    <i class="marke"></i>
+    <div>
+      <h2>Ein Bild zum Reinklettern</h2>
+      <p>Mehr Auflösung, glatte Kanten und Breitbild bis 21:9. Zwischenbilder machen Bewegungen weicher, das Spieltempo bleibt wie im Original.</p>
+      <p>Die feinen Texturen rechts im Vergleich berechnet eine KI auf deinem eigenen Rechner aus deiner Disc. Das ist ein Extra für alle, die das Spiel selbst bauen.</p>
+    </div>
+  </section>
+  <section class="halt">
+    <i class="marke"></i>
+    <div>
+      <h2>An Bord ist alles deutsch</h2>
+      <p>Menü, Anleitung und Spiel gibt es auf Deutsch, Englisch, Französisch, Italienisch und Spanisch. Das Menü kommt im Piratenkleid oder schlicht, und Mods schaltest du dort an und aus.</p>
+    </div>
+  </section>
+  <section class="halt rechts">
+    <i class="marke"></i>
+    <div>
+      <h2>Noch nicht erkundet</h2>
+      <p>Die ersten Level sind bis zum Ende gespielt. Alle übrigen starten und laufen, aber ob sich dort jedes Rätsel lösen lässt, hat noch niemand geprüft.</p>
+      <p>Unter Windows ist das Spiel bisher nur mit Wine getestet, auf dem Steam Deck noch gar nicht.</p>
+    </div>
+  </section>
+  <section class="schatz" id="laden">
+    <svg class="kreuz" viewBox="0 0 200 200" aria-hidden="true"><path d="M34 30Q92 84 168 172M170 28Q104 92 30 168"/></svg>
+    <h2>Hier liegt der Schatz</h2>
+    <ol>
+      <li>Du brauchst deine eigene <b>europäische Disc</b> als Datei, am einfachsten im Format RVZ. Vom Spiel ist nichts enthalten.</li>
+      <li>Lade das Paket und starte es. Unter Windows vorher ganz entpacken, unter Linux die Datei ausführbar machen.</li>
+      <li>Wähle deine Disc-Datei. Das Spiel wird auf deinem Rechner gebaut, das dauert eine bis zehn Minuten und braucht 6 GB Platz.</li>
+    </ol>
+    <p class="laden">
+      <a class="knopf" href="https://github.com/Taktloss/ZackWickiRecomp/releases/latest/download/ZackWiki-Windows.zip">Für Windows laden</a>
+      <a class="knopf" href="https://github.com/Taktloss/ZackWickiRecomp/releases/latest/download/ZackWiki-x86_64.AppImage">Für Linux laden</a>
+    </p>
+    <p>Anleitung und Quelltext liegen auf <a href="https://github.com/Taktloss/ZackWickiRecomp">GitHub</a>.</p>
+  </section>
+</div>
+</main>
+<footer>
+  <p><a href="../">Alle Spiele</a></p>
+  <p>Ein Fanprojekt ohne Verbindung zu Capcom oder Nintendo. Die Bilder sind eigene Aufnahmen aus der PC-Fassung: links mit den 480 Bildzeilen der Wii, rechts mit vierfacher Auflösung, Kantenglättung und HD-Texturen.</p>
+  <p>Diese Seite speichert nichts und lädt nichts von fremden Servern. <a href="schrift/LIZENZ.txt">Schriften</a>, <a href="../gemeinsam/anime-LIZENZ.txt">anime.js</a></p>
+</footer>
+<script src="../gemeinsam/anime.js"></script>
+<script src="../gemeinsam/vergleich.js"></script>
+<script src="seite.js"></script>
+</body>
+</html>
