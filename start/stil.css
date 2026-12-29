@@ -1,13 +1,5 @@
 @font-face{font-family:"Red Hat Display";src:url(redhatdisplay.woff2) format("woff2");font-weight:300 900;font-display:swap}
 @font-face{font-family:"Red Hat Text";src:url(../hoehlenwelt-saga/schrift/redhattext-Regular.woff2) format("woff2");font-display:swap}
-@font-face{font-family:Bookman;src:url(../hoehlenwelt-saga/schrift/bookman-demi.woff2) format("woff2");font-display:swap}
-@font-face{font-family:"RocknRoll One";src:url(../bazooka-sue/schrift/rocknroll-one.woff2) format("woff2");font-display:swap}
-@font-face{font-family:Fredoka;src:url(../micro-maniacs/schrift/fredoka.woff2) format("woff2");font-weight:300 700;font-display:swap}
-@font-face{font-family:"Pirata One";src:url(../zack-und-wiki/schrift/pirata-one.woff2) format("woff2");font-display:swap}
-@font-face{font-family:Kanit;src:url(../madworld/schrift/kanit-black-italic.woff2) format("woff2");font-weight:900;font-style:italic;font-display:swap}
-@font-face{font-family:"Inter Display";src:url(../itf-collection/schrift/inter-display-black-italic.woff2) format("woff2");font-weight:900;font-style:italic;font-display:swap}
-@font-face{font-family:C059;src:url(../rent-a-hero/schrift/c059-bold.woff2) format("woff2");font-weight:700;font-display:swap}
-@font-face{font-family:"URW Gothic";src:url(../bifi-2/schrift/urw-gothic-demi.woff2) format("woff2");font-weight:600;font-display:swap}
 *{box-sizing:border-box}
 /* Farben: Catppuccin Mocha */
 :root{--rand:clamp(18px,4.4vw,72px);--grund:#1e1e2e;--flaeche:#313244;--text:#cdd6f4;--leise:#a6adc8}
@@ -26,21 +18,16 @@ section{flex:2 1 0;display:grid;grid-template-columns:calc(var(--rand) + clamp(1
 h2{display:flex;flex-direction:column;justify-content:center;gap:.45em;padding-left:var(--rand);font:800 clamp(1.1rem,1.5vw,1.75rem)/1.1 "Red Hat Display",sans-serif;letter-spacing:-.02em;color:var(--ton)}
 h2 svg{width:clamp(40px,4.4vw,76px);fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;margin-left:-.1em}
 section>div{display:flex;flex-direction:column;min-width:0}
-.spiel{flex:1;display:flex;flex-direction:column;justify-content:center;padding:min(.4svh,8px) 14px min(.4svh,8px) clamp(12px,1.6vw,28px);border-right:8px solid transparent;text-decoration:none;line-height:1.1}
+/* Links das Logo aus dem Spiel, daneben worum es geht */
+.spiel{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);align-items:center;gap:clamp(12px,1.6vw,28px);padding:min(.9svh,10px) 14px min(.9svh,10px) clamp(12px,1.6vw,28px);border-right:8px solid transparent;text-decoration:none}
 .spiel.an{background:var(--grund);border-color:var(--farbe)}
-.spiel b{display:block;font:400 clamp(1.4rem,min(3vw,4svh),3.4rem)/1.05 var(--art);color:var(--farbe)}
-.spiel small{display:block;margin-top:.2em;font-size:.95rem;color:var(--text)}
-.spiel img{position:absolute;top:0;right:0;width:50%;height:100%;object-fit:cover;opacity:0;pointer-events:none;transition:opacity .35s}
-.spiel.an img{opacity:1;pointer-events:auto}
-.spiel:focus-visible{outline:none}.spiel:focus-visible b{text-decoration:underline;text-decoration-thickness:.08em;text-underline-offset:.14em}
-.zack{--farbe:#fab387;--art:"Pirata One"}.zack b{font-size:clamp(1.6rem,min(3.7vw,5svh),4.1rem);line-height:.95}
-.mad{--farbe:#f38ba8;--art:Kanit}.mad b{font-weight:900;font-style:italic}
-.itf{--farbe:#f9e2af;--art:"Inter Display"}.itf b{font-weight:900;font-style:italic;letter-spacing:-.03em;word-spacing:.08em}
-.micro{--farbe:#89b4fa;--art:Fredoka}.micro b{font-weight:700}
-.rent{--farbe:#cba6f7;--art:C059}.rent b{font-weight:700;letter-spacing:-.03em}
-.bifi{--farbe:#a6e3a1;--art:"URW Gothic"}.bifi b{font-weight:600;letter-spacing:-.04em}
-.sue{--farbe:#f5c2e7;--art:"RocknRoll One"}
-.hoehle{--farbe:#94e2d5;--art:Bookman}.hoehle b{font-size:clamp(1.3rem,min(2.5vw,3.8svh),2.8rem);white-space:nowrap}
+.spiel b{position:relative;align-self:stretch;min-height:46px}
+.spiel b img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:left center}
+.spiel small{font-size:clamp(.92rem,1.05vw,1.15rem);line-height:1.3;color:var(--text)}
+.spiel>img{position:absolute;top:0;right:0;width:50%;height:100%;object-fit:cover;opacity:0;pointer-events:none;transition:opacity .35s}
+.spiel.an>img{opacity:1;pointer-events:auto}
+.spiel:focus-visible{outline:4px solid var(--farbe);outline-offset:-4px}
+.zack{--farbe:#fab387}.mad{--farbe:#f38ba8}.itf{--farbe:#f9e2af}.micro{--farbe:#89b4fa}.rent{--farbe:#cba6f7}.sue{--farbe:#f5c2e7}.bifi{--farbe:#a6e3a1}.hoehle{--farbe:#94e2d5}
 footer{padding-bottom:min(2.2svh,24px);color:var(--leise);font-size:.84rem;line-height:1.35}
 @media(max-width:820px){
  header,main,footer{width:auto}
@@ -48,9 +35,8 @@ footer{padding-bottom:min(2.2svh,24px);color:var(--leise);font-size:.84rem;line-
  main{gap:14px;padding-block:22px 26px}
  section{display:block;padding:18px var(--rand) 16px}
  h2{flex-direction:row;align-items:center;justify-content:start;gap:12px;padding:0;margin-bottom:8px;font-size:1.6rem}h2 svg{width:40px}
- .spiel,.spiel.an{display:grid;grid-template-columns:104px minmax(0,1fr);column-gap:18px;align-content:center;padding:8px 0;border:0;background:none}
- .spiel img{position:static;grid-row:1/3;width:104px;height:104px;border-radius:8px;opacity:1}
- .spiel b{align-self:end;font-size:1.75rem}.zack b{font-size:2.2rem}.hoehle b{font-size:clamp(1.05rem,5.3vw,1.32rem)}
+ .spiel,.spiel.an{grid-template-columns:104px minmax(0,1fr);grid-template-rows:66px auto;gap:4px 18px;align-content:center;padding:8px 0;border:0;background:none}
+ .spiel>img{position:static;grid-row:1/3;width:104px;height:104px;border-radius:8px;opacity:1}
  .spiel small{align-self:start}
  footer{padding-bottom:24px}
 }
