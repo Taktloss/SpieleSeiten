@@ -7,6 +7,7 @@
 @font-face{font-family:Kanit;src:url(../madworld/schrift/kanit-black-italic.woff2) format("woff2");font-weight:900;font-style:italic;font-display:swap}
 @font-face{font-family:"Inter Display";src:url(../itf-collection/schrift/inter-display-black-italic.woff2) format("woff2");font-weight:900;font-style:italic;font-display:swap}
 @font-face{font-family:C059;src:url(../rent-a-hero/schrift/c059-bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"URW Gothic";src:url(../bifi-2/schrift/urw-gothic-demi.woff2) format("woff2");font-weight:600;font-display:swap}
 *{box-sizing:border-box}
 /* Farben: Catppuccin Mocha */
 :root{--rand:clamp(18px,4.4vw,72px);--grund:#1e1e2e;--flaeche:#313244;--text:#cdd6f4;--leise:#a6adc8}
@@ -33,12 +34,9 @@ h2{margin-bottom:.15em;font:700 1.05rem/1.25 "Red Hat Display",sans-serif}
 .itf{--farbe:#f9e2af;--art:"Inter Display"}.itf b{font-weight:900;font-style:italic;letter-spacing:-.03em;word-spacing:.08em}
 .micro{--farbe:#89b4fa;--art:Fredoka}.micro b{font-weight:700}
 .rent{--farbe:#cba6f7;--art:C059}.rent b{font-weight:700;letter-spacing:-.03em}
+.bifi{--farbe:#a6e3a1;--art:"URW Gothic"}.bifi b{font-weight:600;letter-spacing:-.04em}
 .sue{--farbe:#f5c2e7;--art:"RocknRoll One"}
 .hoehle{--farbe:#94e2d5;--art:Bookman}.hoehle b{font-size:clamp(1.3rem,min(2.8vw,3.8svh),3rem);white-space:nowrap}
-/* Demnächst: noch keine eigene Seite, darum kein Verweis */
-.bald{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 1em}.bald h2{margin:0}.bald p{display:flex;align-items:baseline;gap:.6em}
-.bald b{font:800 1.25rem/1.15 "Red Hat Display",sans-serif}
-.bald small{font-size:.92rem;line-height:1.2;color:var(--leise)}
 footer{padding-bottom:min(2.2svh,24px);color:var(--leise);font-size:.84rem;line-height:1.35}
 @media(max-width:820px){
  header,main,footer{width:auto}

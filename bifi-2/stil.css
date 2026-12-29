@@ -1,0 +1,68 @@
+@font-face{font-family:"URW Gothic";src:url(schrift/urw-gothic-demi.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Red Hat Text";src:url(../hoehlenwelt-saga/schrift/redhattext-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Red Hat Text";src:url(../hoehlenwelt-saga/schrift/redhattext-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--rot:#c20f1e;--nacht:#1b1838;--stein:#6f6cc0;--gelb:#ffd21f;--stahl:#9c9ca6;--rand:clamp(18px,4.4vw,72px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--nacht);color:#fff;font:400 1.12rem/1.55 "Red Hat Text",sans-serif}
+h1,h2,h3,p,ol,ul,dl,dd{margin:0}
+h1,h2,h3,dt{font-family:"URW Gothic",sans-serif;font-weight:600;line-height:1.05;letter-spacing:-.035em}
+h2{font-size:clamp(2rem,3.7vw,3.3rem);text-wrap:balance}
+b{font-weight:600}
+a{color:var(--gelb);text-underline-offset:.18em}
+kbd{font:600 .85em "Red Hat Text",sans-serif;letter-spacing:0;padding:.08em .45em;border:2px solid currentColor;border-radius:5px}
+:focus-visible{outline:4px solid var(--gelb);outline-offset:3px}
+.leiste{padding:7px var(--rand);font-size:1rem;line-height:24px;background:#0e0c20}
+.leiste a{color:#fff}
+
+/* Der Aufzug: Bild in der Kabine, davor zwei Türen, daneben die Tafel mit den Stockwerken */
+.lobby{display:grid;grid-template-columns:minmax(0,1fr) minmax(330px,430px);gap:clamp(26px,4vw,64px);align-items:center;min-height:calc(100svh - 38px);padding:26px var(--rand);background:var(--rot)}
+.schacht{width:100%;max-width:calc((100svh - 160px)*4/3);justify-self:end;background:#3a3a44;padding:0 14px 14px}
+.anzeige{display:flex;justify-content:center;align-items:center;gap:.5em;height:46px;font:600 1.5rem/1 "URW Gothic",sans-serif;color:var(--gelb)}
+.anzeige span{font-size:1rem;opacity:.35}.faehrt .anzeige span{opacity:1}.anzeige .ab{rotate:180deg}
+.anzeige b{width:1.2em;text-align:center}
+.kabine{position:relative;aspect-ratio:4/3;overflow:hidden;background:#000}
+.kabine img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.tuer{position:absolute;top:0;bottom:0;width:50.1%;background:linear-gradient(90deg,#b4b4be,var(--stahl) 60%,#85858f);translate:var(--x) 0}
+.tuer.links{left:0;border-right:2px solid #4c4c56;--x:calc(var(--zu,0)*100% - 100%)}
+.tuer.rechts{right:0;border-left:2px solid #4c4c56;--x:calc(100% - var(--zu,0)*100%)}
+h1{font-size:clamp(4rem,7.4vw,7.4rem);line-height:.85;letter-spacing:-.06em}
+h1 span{display:block;font-size:.31em;line-height:1.1;letter-spacing:-.03em;color:var(--gelb);margin-top:.5em}
+.text p{margin:1.1em 0 1.3em}
+.tafel{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:var(--nacht);border-radius:10px;padding:12px}
+.tafel button{display:flex;align-items:center;gap:.6em;border:0;border-radius:6px;padding:7px;background:none;color:#fff;font:400 1.06rem/1.1 "Red Hat Text",sans-serif;text-align:left;cursor:pointer}
+.tafel b{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#e9e2cf;color:var(--nacht);font:600 1.25rem/1 "URW Gothic",sans-serif;box-shadow:inset 0 0 0 4px #b59a55}
+.tafel button:hover{background:#322d63}
+.tafel [aria-pressed=true]{font-weight:600}
+.tafel [aria-pressed=true] b{background:var(--gelb);box-shadow:inset 0 0 0 4px #fff}
+.knopf{display:inline-block;background:var(--gelb);color:var(--nacht);font:600 1.25rem/1.2 "URW Gothic",sans-serif;letter-spacing:-.02em;text-decoration:none;padding:.65em 1.15em;border-radius:8px}
+.lobby .knopf{margin-top:20px}
+.knopf:hover{background:#fff}
+
+.probe{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px clamp(28px,5vw,80px);align-items:center;padding:84px var(--rand)}
+.probe h2{font-size:clamp(2.4rem,5.4vw,5rem);line-height:.98;color:var(--gelb)}
+.probe p+p{margin-top:1em}
+.neu{background:var(--stein);color:#0e0c20;padding:76px var(--rand) 84px}
+.neu dl{display:grid;grid-template-columns:1fr 1fr;gap:40px clamp(30px,6vw,100px);margin-top:40px}
+.neu dt{font-size:1.65rem;margin-bottom:.4em}.neu dd{max-width:32em}
+.bilder{display:grid;grid-template-columns:repeat(3,1fr);gap:0;background:#000}
+.bilder img{display:block;width:100%;height:auto}
+.start{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(30px,6vw,100px);align-items:start;padding:84px var(--rand)}
+.start ol{padding-left:1.25em;margin:1.2em 0 1.5em;max-width:34em}.start li+li{margin-top:.55em}
+.start div>p{margin-top:1.3em}
+.hinweis{background:#2a2654;padding:28px 30px 32px;border-radius:10px}
+.hinweis h3{font-size:1.5rem}.hinweis ul{padding-left:1.1em;margin-top:.8em}
+footer{padding:28px var(--rand) 40px;background:#0e0c20;color:#c4c1e4;font-size:.96rem}
+footer p{max-width:62em}footer p+p{margin-top:.6em}
+
+@media(max-width:900px){
+ .lobby{grid-template-columns:minmax(0,1fr);padding:0 0 40px;gap:26px;min-height:0}
+ .schacht{max-width:none;padding:0 0 8px}
+ .lobby .text{padding-inline:var(--rand)}
+ h1{font-size:clamp(4rem,21vw,6.4rem)}
+ .probe,.start{grid-template-columns:minmax(0,1fr);padding-block:56px}
+ .neu{padding-block:56px}.neu dl{grid-template-columns:1fr;gap:28px}
+ .bilder{grid-template-columns:1fr}
+}
+@media(max-width:360px){.tafel button{font-size:.92rem;gap:.4em;padding:5px 2px}.tafel{padding:10px 8px;gap:6px 2px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

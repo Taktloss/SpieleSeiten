@@ -1,0 +1,4 @@
+Die Schriften sind auf lateinische Zeichen gekürzt und als WOFF2 gespeichert.
+
+- URW Gothic Demi (`urw-gothic-demi.woff2`): GNU AGPL 3.0 mit Ausnahme für Dokumente, Quelle: https://github.com/ArtifexSoftware/urw-base35-fonts
+- Red Hat Text: siehe ../hoehlenwelt-saga/schrift/LIZENZ.txt

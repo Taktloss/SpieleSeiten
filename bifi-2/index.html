@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bi-Fi 2: Action in Hollywood auf dem PC von heute</title>
+<meta name="description" content="Das Werbe-Adventure Bi-Fi 2 – Action in Hollywood von 1994 läuft direkt auf Windows und Linux, ohne DOSBox und Bild für Bild wie damals.">
+<meta name="theme-color" content="#1b1838">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23c20f1e'/%3E%3Cpath d='M16 4l7 9H9zM16 28l7-9H9z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="stil.css?v=57ba32ea">
+</head>
+<body>
+<nav class="leiste"><a href="../de.html">Alle Spiele</a></nav>
+<main>
+<section class="lobby">
+  <div class="schacht">
+    <p class="anzeige" aria-hidden="true"><span id="pfeil">▲</span><b id="etage">4</b></p>
+    <div class="kabine">
+      <img id="kulisse" src="bilder/4.webp" alt="Kulisse eines Dinosaurierfilms mit Kamera, Scheinwerfern und einem Tyrannosaurus" width="1600" height="1200">
+      <i class="tuer links"></i><i class="tuer rechts"></i>
+    </div>
+  </div>
+  <div class="text">
+    <h1>Bi-Fi 2 <span>Action in Hollywood</span></h1>
+    <p>Lukas soll dem Studiodirektor ein Drehbuch bringen, persönlich. Dazwischen liegen acht Stockwerke voller Filmkulissen. Das Werbe-Adventure von 1994 läuft jetzt direkt auf deinem PC.</p>
+    <div class="tafel" role="group" aria-label="Stockwerk wählen">
+      <button type="button" aria-pressed="false" data-etage="7" data-text="Lukas in der Kulisse eines Alienfilms, daneben ein Mann in einer Maschine"><b>7</b>Alienfilm</button>
+      <button type="button" aria-pressed="false" data-etage="6" data-text="Kaputte Holzbrücke vor einer blauen Wand"><b>6</b>Blaue Wand</button>
+      <button type="button" aria-pressed="false" data-etage="5" data-text="Kantine mit orangefarbenen Bänken und einer langen Theke"><b>5</b>Kantine</button>
+      <button type="button" aria-pressed="true" data-etage="4" data-text="Kulisse eines Dinosaurierfilms mit Kamera, Scheinwerfern und einem Tyrannosaurus"><b>4</b>Dinos</button>
+      <button type="button" aria-pressed="false" data-etage="3" data-text="Brücke eines Raumschiffs, davor steht eine Filmkamera"><b>3</b>Raumschiff</button>
+      <button type="button" aria-pressed="false" data-etage="2" data-text="Tonstudio mit Mischpult und Kabeln auf dem Holzboden"><b>2</b>Tonstudio</button>
+      <button type="button" aria-pressed="false" data-etage="1" data-text="Lager für Requisiten mit vollen Regalen"><b>1</b>Requisiten</button>
+      <button type="button" aria-pressed="false" data-etage="e" data-text="Rote VIP-Lounge mit Bar, Sofa und Wasserbecken"><b>E</b>VIP-Lounge</button>
+    </div>
+    <a class="knopf" href="#laden">Herunterladen</a>
+  </div>
+</section>
+
+<section class="probe">
+  <h2>931.044 Bilder lang neben dem Original</h2>
+  <div>
+    <p>Ein ganzes Durchspiel lief zum Vergleich neben der Fassung von 1994 her, vom neuen Spiel bis zum Abspann. An 931 Stellen wurde das komplette Bild geprüft. Es war jedes Mal bis auf den letzten Pixel gleich.</p>
+    <p>Sogar die kleinen Fehler von damals sind absichtlich noch drin.</p>
+  </div>
+</section>
+
+<section class="neu">
+  <h2>Was trotzdem neu ist</h2>
+  <dl>
+    <div><dt>Kein DOSBox mehr</dt><dd>Es ist ein richtiges Programm für Windows und Linux. Installiert werden muss nichts.</dd></div>
+    <div><dt>Alles auf <kbd>F12</kbd></dt><dd>Vollbild, Bildfilter, Röhrenzeilen, Mausgeschwindigkeit: Die Einstellungen öffnen sich mitten im Spiel.</dd></div>
+    <div><dt>Mit Gamepad</dt><dd>Der linke Stick bewegt den Zeiger. Die Knöpfe belegst du, wie du willst.</dd></div>
+    <div><dt>Der alte Klang</dt><dd>Musik und Geräusche kommen aus einer nachgebauten Sound-Blaster-Karte. Du suchst dir sogar das Modell aus.</dd></div>
+  </dl>
+</section>
+
+<section class="bilder" aria-label="Weitere Bilder">
+  <img src="bilder/buero.webp" width="1600" height="1200" loading="lazy" alt="Büro mit Aktenregalen, Lukas spricht mit einer blonden Frau">
+  <img src="bilder/auto.webp" width="1600" height="1200" loading="lazy" alt="Halbes Auto auf einer Holzbühne vor blauer Wand">
+  <img src="bilder/hoehle.webp" width="1600" height="1200" loading="lazy" alt="Dunkle Höhle mit zwei Fackeln und einer Truhe">
+</section>
+
+<section class="start" id="laden">
+  <div>
+    <h2>Diskette raussuchen und los</h2>
+    <ol>
+      <li>Lade das Paket für dein System. Unter Windows entpackst du es, unter Linux machst du die AppImage-Datei ausführbar.</li>
+      <li>Starte das Programm und wähle den Ordner, in dem deine Datei <b>BIFI.PAK</b> liegt. Sie ist auf der Originaldiskette.</li>
+      <li>Klick auf „Spielen“.</li>
+    </ol>
+    <a class="knopf" href="https://github.com/Taktloss/bifi2/releases/latest">Für Windows oder Linux laden</a>
+    <p>Anleitung und Quelltext liegen auf <a href="https://github.com/Taktloss/bifi2">GitHub</a>.</p>
+  </div>
+  <div class="hinweis">
+    <h3>Gut zu wissen</h3>
+    <ul>
+      <li>Vom Spiel ist nichts enthalten. Du brauchst die Dateien der deutschen Ausgabe von 1994.</li>
+      <li>Auf einem echten Windows-PC ist es noch nicht ausprobiert.</li>
+      <li>Das Linux-Paket braucht ein sehr aktuelles System, zum Beispiel Fedora 44.</li>
+      <li>Wie im Original gibt es nur einen Speicherplatz.</li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer>
+  <p>Ein Fanprojekt ohne Verbindung zu den Rechteinhabern oder zur Marke Bi-Fi. „Bi-Fi 2 – Action in Hollywood“ entstand 1994 bei The Art Department. Die Bilder sind eigene Aufnahmen aus dem laufenden Spiel.</p>
+  <p>Diese Seite speichert nichts und lädt nichts von fremden Servern. <a href="schrift/LIZENZ.txt">Schriften</a>, <a href="../gemeinsam/anime-LIZENZ.txt">anime.js</a></p>
+</footer>
+<script src="../gemeinsam/anime.js?v=e6d9837b"></script>
+<script src="seite.js?v=c430ad52"></script>
+</body>
+</html>
