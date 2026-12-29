@@ -1,0 +1,1 @@
+{"version":"0.0.1","configurations":[{"name":"seiten","runtimeExecutable":"python3","runtimeArgs":["-m","http.server","4870","--bind","127.0.0.1"],"port":4870}]}

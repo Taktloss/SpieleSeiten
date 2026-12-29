@@ -1,0 +1,16 @@
+/* Vergleich alt gegen neu mit Lupe. Form und Farben setzt jede Spielseite selbst:
+   --lupe-form (clip-path), --lupe-breite, --lupe-hoehe, --kante */
+.vergleich{position:relative;aspect-ratio:var(--seiten,16/10);touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:ew-resize}
+.vergleich>img{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+.vergleich>.v-alt{image-rendering:pixelated}
+.vergleich>.v-neu{clip-path:inset(0 0 0 calc(var(--x,.5)*100%))}
+.v-kante{position:absolute;top:0;bottom:0;left:calc(var(--x,.5)*100%);width:2px;margin-left:-1px;background:var(--kante,#fff);pointer-events:none}
+.v-lupe{position:absolute;left:calc(var(--x,.5)*100%);top:calc(var(--y,.5)*100%);width:var(--lupe-breite,200px);height:var(--lupe-hoehe,240px);translate:-50% -50%;touch-action:none;cursor:grab;outline:none}
+.v-lupe:active{cursor:grabbing}
+.v-glas{position:absolute;inset:0;clip-path:var(--lupe-form,circle(50%));background:#000}
+.v-glas i{position:absolute;inset:0;background-repeat:no-repeat}
+.v-glas .g-alt{image-rendering:pixelated}
+.v-glas .g-neu{clip-path:inset(0 0 0 50%)}
+.v-glas::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;background:var(--kante,#fff)}
+.v-schild{position:absolute;bottom:0;padding:.35em .8em;pointer-events:none;transition:opacity .2s}
+.v-schild.links{left:0}.v-schild.rechts{right:0}

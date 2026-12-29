@@ -1,0 +1,89 @@
+/* Vergleich alt gegen neu: ein Griff, der zugleich Lupe ist.
+   Maus und Finger: ziehen oder ins Bild tippen. Tastatur: Pfeiltasten, Umschalt für große Schritte, Pos1 und Ende. */
+(() => {
+  const ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const grenze = (v, a, b) => Math.min(b, Math.max(a, v));
+
+  window.Vergleich = class {
+    constructor(el, { zoom = 3, rahmen = '' } = {}) {
+      this.el = el; this.zoom = zoom; this.x = .5; this.y = .5; this.lauf = null; this.nr = 0;
+      this.alt = el.querySelector('.v-alt'); this.neu = el.querySelector('.v-neu');
+      el.insertAdjacentHTML('beforeend',
+        `<div class="v-kante"></div>
+         <span class="v-schild links">Original</span><span class="v-schild rechts">Verbessert</span>
+         <div class="v-lupe" role="slider" tabindex="0" aria-label="Vergleich: links Original, rechts verbessert"
+              aria-valuemin="0" aria-valuemax="100"><div class="v-glas"><i class="g-alt"></i><i class="g-neu"></i></div>${rahmen}</div>`);
+      this.lupe = el.querySelector('.v-lupe');
+      this.gAlt = el.querySelector('.g-alt'); this.gNeu = el.querySelector('.g-neu');
+      this.links = el.querySelector('.links'); this.rechts = el.querySelector('.rechts');
+      this.lupenbilder();
+      new ResizeObserver(() => this.messen()).observe(el);
+      this.messen(); this.eingabe();
+    }
+    lupenbilder() {
+      this.gAlt.style.backgroundImage = `url("${this.alt.currentSrc || this.alt.src}")`;
+      this.gNeu.style.backgroundImage = `url("${this.neu.currentSrc || this.neu.src}")`;
+    }
+    messen() {
+      this.b = this.el.clientWidth; this.h = this.el.clientHeight;
+      this.lb = this.lupe.offsetWidth; this.lh = this.lupe.offsetHeight;
+      const g = `${this.b * this.zoom}px ${this.h * this.zoom}px`;
+      this.gAlt.style.backgroundSize = this.gNeu.style.backgroundSize = g;
+      this.setze(this.x, this.y);
+    }
+    setze(x, y) {
+      this.x = grenze(x, 0, 1); this.y = grenze(y, 0, 1);
+      this.el.style.setProperty('--x', this.x); this.el.style.setProperty('--y', this.y);
+      // am Bildrand bleibt der Ausschnitt im Bild, damit die Lupe nie ins Leere schaut
+      const rb = this.lb / 2 / this.zoom / this.b, rh = this.lh / 2 / this.zoom / this.h;
+      const mx = grenze(this.x, rb, 1 - rb), my = grenze(this.y, rh, 1 - rh);
+      const p = `${this.lb / 2 - mx * this.b * this.zoom}px ${this.lh / 2 - my * this.h * this.zoom}px`;
+      this.gAlt.style.backgroundPosition = this.gNeu.style.backgroundPosition = p;
+      const proz = Math.round(this.x * 100);
+      this.lupe.setAttribute('aria-valuenow', proz);
+      this.lupe.setAttribute('aria-valuetext', `${proz} % Original, ${100 - proz} % verbessert`);
+      this.links.style.opacity = this.x < .16 ? 0 : 1; this.rechts.style.opacity = this.x > .84 ? 0 : 1;
+    }
+    halt() { this.lauf?.pause(); this.lauf = null; }
+    gleite(x, y, dauer = 450, ease = 'out(3)') {
+      this.halt();
+      if (ruhig || !window.anime) return this.setze(x, y);
+      const p = { x: this.x, y: this.y };
+      this.lauf = anime.animate(p, { x, y, duration: dauer, ease, onUpdate: () => this.setze(p.x, p.y) });
+    }
+    eingabe() {
+      let griff = null;
+      const ort = e => { const r = this.el.getBoundingClientRect(); return [(e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height]; };
+      this.el.addEventListener('pointerdown', e => {
+        if (e.button) return;
+        const [x, y] = ort(e), amGriff = this.lupe.contains(e.target);
+        this.halt();
+        griff = { dx: amGriff ? this.x - x : 0, dy: amGriff ? this.y - y : 0, cx: e.clientX, cy: e.clientY };
+        this.el.setPointerCapture(e.pointerId);
+        if (!amGriff) this.gleite(x, y, 260);
+        this.lupe.focus({ preventScroll: true });
+        e.preventDefault();
+      });
+      this.el.addEventListener('pointermove', e => {
+        if (!griff || (e.clientX === griff.cx && e.clientY === griff.cy)) return;
+        griff.cx = e.clientX; griff.cy = e.clientY;
+        this.halt(); const [x, y] = ort(e); this.setze(x + griff.dx, y + griff.dy);
+      });
+      for (const t of ['pointerup', 'pointercancel']) this.el.addEventListener(t, () => { griff = null; });
+      this.lupe.addEventListener('keydown', e => {
+        const s = e.shiftKey ? .1 : .02;
+        const z = { ArrowLeft: [-s, 0], ArrowRight: [s, 0], ArrowUp: [0, -s], ArrowDown: [0, s], Home: [-1, 0], End: [1, 0] }[e.key];
+        if (!z) return;
+        e.preventDefault(); this.halt(); this.setze(this.x + z[0], this.y + z[1]);
+      });
+    }
+    async zeige({ original, verbessert, beschreibung, x, y }) {
+      const nr = ++this.nr, laden = src => { const i = new Image(); i.src = src; return i.decode(); };
+      await Promise.all([laden(original), laden(verbessert)]);
+      if (nr !== this.nr) return false; // inzwischen wurde eine andere Szene gewählt
+      this.alt.src = original; this.neu.src = verbessert; this.alt.alt = beschreibung;
+      this.lupenbilder(); this.gleite(x, y, 900, 'inOut(3)');
+      return true;
+    }
+  };
+})();
